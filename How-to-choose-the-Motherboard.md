@@ -25,7 +25,9 @@ This Article is providing choices of Motherboards classified as shown above
 
 ## Side by side comparison in Tables
 
-| Motherboard Feature | Feature explained |
+Motherboards (MoBo) are grouped into the three Classes as described above. Within a class the suggested MoBos are compared in a table with a standardized features set. The features are explained below:
+
+| MoBo Feature | Feature explained |
 |--------------------:|:------------------|
 |MoBo►Form Factor | Size of Motherboard. Mini-ITX is small size ideal for Mini PC|
 | MoBo►Chip | The Motherboard Chip determines performance and features |
@@ -44,3 +46,5 @@ This Article is providing choices of Motherboards classified as shown above
 | I/O►Parallel Port | Needed to control CNC Machines or legacy printer |
 | Display►No Ports | How many Displays can you connect without adding a GPU card |
 | Display►4k Support | Can you drive a 4K Display without a GPU card |
+
+

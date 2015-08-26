@@ -23,5 +23,11 @@ Yes! Learning how to choose components for a DIY computer is time consuming. Thi
 
 This Article is providing choices of Motherboards classified as shown above
 
+## Side by side comparison in Tables
+
+| Motherboard Feature | Feature explained |
+|--------------------:|:------------------|
+|MoBo►Form Factor | Size of Motherboard. Common sizes are ATX, Micro ATX and Mini-ITX. Since in this context we are building Mini Computer and All-In-One Computer, we will be using only Mini-ITX size.|
+
 
 

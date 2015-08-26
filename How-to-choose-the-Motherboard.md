@@ -27,7 +27,20 @@ This Article is providing choices of Motherboards classified as shown above
 
 | Motherboard Feature | Feature explained |
 |--------------------:|:------------------|
-|MoBo►Form Factor | Size of Motherboard. Common sizes are ATX, Micro ATX and Mini-ITX. Since in this context we are building Mini Computer and All-In-One Computer, we will be using only Mini-ITX size.|
-
-
-
+|MoBo►Form Factor | Size of Motherboard. Mini-ITX is small size ideal for Mini PC|
+| MoBo►Chip | The Motherboard Chip determines performance and features |
+| CPU►intel/AMD | This Motherboard is either for Intel or AMD CPU |
+| CPU►Socket Name | Make sure the CPU you want to use has same Socket Name |
+| CPU►Overclock | Are you allowed to run the CPU faster than spec? |
+| Disk►Hybrid Disk | Accelerate your HD with your SSD |
+| Disk►RAID5 | RAID5 treats 3 or more HDD as one drive, making it more fast and secure | 
+| Disk►Qty SATA Ports | Number of SATA ports. Important if you want to use RAID |
+| Disk►M2 | M2 is a port for SSD drives that are faster than SATA 3 |
+| Mem►Max size | Maximum size of Memory |
+| Mem►Speed | Maximum Memory Speed in MHz
+| I/O►WLan | Is Wireless Network integrated to Motherboard? |
+| I/O►mPCIe socket | Used to connect a WLan Module or mSATA Module |
+| I/O►No USB ports | Number of USB ports in IO Panel |
+| I/O►Parallel Port | Needed to control CNC Machines or legacy printer |
+| Display►No Ports | How many Displays can you connect without adding a GPU card |
+| Display►4k Support | Can you drive a 4K Display without a GPU card |

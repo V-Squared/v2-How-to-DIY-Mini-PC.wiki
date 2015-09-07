@@ -50,7 +50,7 @@ To make picking a Motherboard easier the V²Configurator simply asks you about y
 # Motherboard Comparison
 
 ## Comparison Table
-| MoBo Feature        | Entry A | Entry B |Mid Range|High End |
+| MoBo Feature        |Entry AMD|Entry Intel|Mid Range|High End |
 |:--------------------|:-------:|:-------:|:-------:|:-------:|
 | MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[H97M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157526)|[Z97E-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157504)|
 | MoBo►Brand          |MSI      |ASRock   |ASRock   |ASRock   |

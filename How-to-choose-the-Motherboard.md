@@ -69,8 +69,8 @@ To make picking a Motherboard easier the V²Configurator simply asks you about y
 | Mem►Speed           |1600 MHz |1600 MHz |1600 MHz |3200 MHz |
 | I/O►WLan            |No       |No       |Yes      |Yes      | 
 | I/O►mPCIe socket    |Yes      |No       |Yes (*4)|Yes (*4)| 
-| I/O►No USB ports    |4        |6        |6        |6        |
-| Display►No Ports    |3        |3        |3        |3        |
+| I/O►Qty USB ports   |4        |6        |6        |6        |
+| Display►Qty Ports   |3        |3        |3        |3        |
 | Display►UHD (*5) Support|UHD@30Hz |1080p@60Hz|1080p@60Hz|UHD@60Hz  |
 
 - (*1) All Motherboard IO is integrated into AM1 CPU. Thus no MoBo Chip needed.

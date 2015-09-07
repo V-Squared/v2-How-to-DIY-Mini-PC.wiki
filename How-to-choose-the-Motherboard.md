@@ -50,12 +50,11 @@ To make picking a Motherboard easier the V²Configurator simply asks you about y
 # Motherboard Comparison
 
 ## Comparison Table
-| MoBo Feature        | MoBo 1  | MoBo 2  | MoBo 3  | MoBo 4  |
+| MoBo Feature        | Entry A | Entry B |Mid Range|High End |
 |:--------------------|:-------:|:-------:|:-------:|:-------:|
 | MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[H97M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157526)|[Z97E-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157504)|
 | MoBo►Brand          |MSI      |ASRock   |ASRock   |ASRock   |
 | MoBo►Form Factor    |Mini-ITX |Mini-ITX |Mini-ITX |Mini-ITX |
-| MoBo►Class          |Entry    |Entry    |Mid Range|High End |
 | MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[H97](http://ark.intel.com/products/82010/Intel-DH82H97-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
 | MoBo►Price          | $ 30    | $ 56    | $90     |$130     | 
 | CPU►intel/AMD       |AMD      |Intel    |Intel    |Intel    |

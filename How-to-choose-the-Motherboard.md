@@ -46,6 +46,9 @@ We have selected 4 Motherboards for you covering the range from lowest cost to m
 ## Assign Motherboards to Use Cases
 To make picking a Motherboard easier the V²Configurator simply asks you about your Use Case and your performance class and picks the right motherboard for you.
 
+## Advice
+Short advice which motherboard to choose for which purpose
+
 
 # Motherboard Comparison
 
@@ -104,3 +107,20 @@ To make picking a Motherboard easier the V²Configurator simply asks you about y
 | I/O►No USB ports | Number of USB ports in IO Panel |
 | Display►No Ports | How many Displays can you connect without adding a GPU card |
 | Display►4k Support | Can you drive a 4K Display without a GPU card |
+
+# Advice
+## Entry AMD
+Choose this motherboard if lowest power consumption is most important. You have CPU choices of 12 and 25W. The lowest Intel CPU choice is 35 W. But since the Motherboard chip is integrated in AMD AM1 and not integrated in Intel CPUs your power consumption comparison is 12 W versus 48W. Keep in mind though that maximum performance of Entry AMD line is limited to about the performance level of a tablet. In some countries Entry AMD is half the cost for motherboard and CPU when compared to Entry Intel. In other countries the cost is the same.
+
+## About Intel Motherboards
+Intel CPUs span the range from entry level (Celeron) to High End (i7), all using the same socket LGA 1150. This means you can start with an entry level CPU and upgrade your CPU later. All selected motherboards feature the LGA 1150, as such they all can take the i7 CPU. What makes a difference in motherboard features are the performance of connected accessories. Such as how many disks, RAID, maximum memory clock, etc. This motherboard directly supports UHD = 4k Display. Only at 30 Hz, but will be sufficient for high end picture frame.
+
+## Entry Intel
+Lowest cost Intel Motherboard. Comes with all basic features, such as 2 Disks, 16 MHz DDR3. 3 Display supported, resolution up to HD = 1920 x 1080 @ 60Hz
+
+## Mid Range Intel
+All features if Entry Intel plus step up features: Much faster Disk performance by supporting RAID 5 and Hybrid Disk. Build in high speed WiFi. 
+
+## High End Intel
+All features if Entry Intel plus step up features: Double Memory Speed, Support for Overclocking, Support for UHD Displays = 3840 x 2160 @ 60 Hz.
+

@@ -56,7 +56,7 @@ To make picking a Motherboard easier the V²Configurator simply asks you about y
 | MoBo►Brand          |MSI      |ASRock   |ASRock   |ASRock   |
 | MoBo►Form Factor    |Mini-ITX |Mini-ITX |Mini-ITX |Mini-ITX |
 | MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[H97](http://ark.intel.com/products/82010/Intel-DH82H97-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
-| MoBo►Price          | $ 30    | $ 56    | $90     |$130     | 
+| MoBo►Price          | $ 35    | $ 55    | $96     |$130     | 
 | CPU►intel/AMD       |AMD      |Intel    |Intel    |Intel    |
 | CPU►Max Benchmark   |         |         |         |         |
 | CPU►Socket Name     |AM1 (*2) |LGA 1150 (*3) |LGA 1150 |LGA 1150 |

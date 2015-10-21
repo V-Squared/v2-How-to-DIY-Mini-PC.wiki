@@ -41,7 +41,7 @@ This Article is providing choices of Motherboards for the three performance clas
 
 
 ## Side by side comparison
-We have selected 4 Motherboards for you covering the range from lowest cost to most powerful. We put them into one table for most convenient side by side comparison. All features are explained in another table.
+We have selected 3 Motherboards for you covering the range from lowest cost to most powerful. We put them into one table for most convenient side by side comparison. All features are explained in another table.
 
 ## Assign Motherboards to Use Cases
 To make picking a Motherboard easier the V²Configurator simply asks you about your Use Case and your performance class and picks the right motherboard for you.
@@ -53,34 +53,35 @@ Short advice which motherboard to choose for which purpose
 # Motherboard Comparison
 
 ## Comparison Table
-| MoBo Feature        |Entry AMD|Entry Intel|Mid Range|High End |
-|:--------------------|:-------:|:-------:|:-------:|:-------:|
-| MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[H97M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157526)|[Z97E-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157504)|
-| MoBo►Brand          |MSI      |ASRock   |ASRock   |ASRock   |
-| MoBo►Form Factor    |Mini-ITX |Mini-ITX |Mini-ITX |Mini-ITX |
-| MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[H97](http://ark.intel.com/products/82010/Intel-DH82H97-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
-| MoBo►Price          | $35     | $55     | $96     |$130     | 
-| CPU►intel/AMD       |AMD      |Intel    |Intel    |Intel    |
-| CPU►Max Benchmark   |         |         |         |         |
-| CPU►Socket Name     |AM1 (*2) |LGA 1150 (*3) |LGA 1150 |LGA 1150 |
-| CPU►Overclock       |No       |No       |No       |Yes      | 
-| Disk►Hybrid Disk    |No       |No       |Yes      |Yes      | 
-| Disk►RAID5          |No       |No       |Yes      |Yes      |
-| Disk►Qty SATA Ports |2        |2        |5        |6        |
-| Disk►M2             |No       |No       |No       |Yes      |
-| Mem►Max size        |32 GB    |16 GB    |16 GB    |16 GB    |
-| Mem►Speed           |1600 MHz |1600 MHz |1600 MHz |3200 MHz |
-| I/O►WLan            |No       |No       |Yes      |Yes      | 
-| I/O►mPCIe socket    |Yes      |No       |Yes (*4)|Yes (*4)| 
-| I/O►Qty USB ports   |4        |6        |6        |6        |
-| Display►Qty Ports   |3        |3        |3        |3        |
-| Display►UHD (*5) Support|UHD@30Hz |1080p@60Hz|1080p@60Hz|UHD@60Hz  |
+| MoBo Feature        |Entry Level|Mid Range|High End |
+|:--------------------|:-------:|:-------:|:-------:|
+| MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[Z170M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157651)|
+| MoBo►Brand          |MSI      |ASRock   |ASRock   |
+| MoBo►Form Factor    |Mini-ITX |Mini-ITX |Mini-ITX |
+| MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
+| MoBo►Price          | $35     | $55     |$129     | 
+| CPU►intel/AMD       |AMD      |Intel    |Intel    |
+| CPU►Max Benchmark   |         |         |         |
+| CPU►Socket Name     |AM1 (*2) |LGA 1150 (*3) |LGA 1151 (*4) |
+| CPU►Overclock       |No       |No       |Yes      | 
+| Disk►Hybrid Disk    |No       |No       |Yes      | 
+| Disk►RAID5          |No       |No       |Yes      |
+| Disk►Qty SATA Ports |2        |2        |4        |
+| Mem►Max size        |32 GB    |16 GB    |32 GB    |
+| Mem►Type            |DDR3     |DDR3     |DDR4     |
+| Mem►Speed           |1600 MHz |1600 MHz |3200 MHz |
+| I/O►WLan            |No       |No       |Yes      | 
+| I/O►mPCIe socket    |Yes      |No       |Yes (*5) | 
+| I/O►Qty USB ports   |4        |6        |6        |
+| Display►Qty Ports   |3        |3        |3        |
+| Display►UHD (*6) Support|UHD@30Hz |1080p@60Hz|UHD@60Hz  |
 
 - (*1) All Motherboard IO is integrated into AM1 CPU. Thus no MoBo Chip needed.
 - (*2) AM1 CPU have by far lowest cost and power consumption. But maximum performance is limited to about same performance as a high end tablet.
-- (*3) All current intel Desktop CPU use this socket from entry level to high end.
-- (*4) The mPCIe socket is occupied with included WLan module
-- (*5) UHD Is one form of 4K Display resolution of 3940x2160 pixels size
+- (*3) All current intel Desktop CPU use this socket from entry level to high end, except the very latest ones
+- (*4) Brand new CPU socket, just released in second half of 2015
+- (*5) The mPCIe socket is occupied with included WLan module
+- (*6) UHD Is one form of 4K Display resolution of 3940x2160 pixels size
 
 
 
@@ -98,8 +99,8 @@ Short advice which motherboard to choose for which purpose
 | Disk►Hybrid Disk | Accelerate your HD with your SSD |
 | Disk►RAID5 | RAID5 treats 3 or more HDD as one drive, making it more fast and secure | 
 | Disk►Qty SATA Ports | Number of SATA ports. Important if you want to use RAID |
-| Disk►M2 | M2 is a port for SSD drives that are faster than SATA 3 |
 | Mem►Max size | Maximum size of Memory |
+| Mem►Type | DDR3 is the standard memory type | DDR4 is the breaking new memory type, offering more speed |
 | Mem►Speed | Maximum Memory Speed in MHz |
 | Mem►ECC | Parity Check on Memory. Provides additional data protection  |
 | I/O►WLan | Is Wireless Network integrated to Motherboard? |

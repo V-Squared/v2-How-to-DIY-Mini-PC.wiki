@@ -22,11 +22,11 @@ There are a huge number of motherboard out there, each with a very long list of 
 This Article is part of three community projects, all designed to simplify building DIY PCs
 
 - **ViCase:** Indiegogo Project. A DIY Mini and All-IN-One Computer Case System
-- **V²Configurator:** GitHub Project. Configurator assisting you when configuration your PC
-- **This Article Series:** In depth Know How. In case you want to tune Ready Made Configs of the V² Configurator
+- **V²Configurator:** GitHub Project. The Configurator assists you when configuration your PC
+- **This Article Series:** In depth Know How. In case you want to tune Ready Made Configurations of the V² Configurator
 
 ## Is there an easier way
-Yes! Learning how to choose components for a DIY computer is time consuming. This is why we created a shortcut for you. Go to the V²Configurator, open Ready Configs. Pick your Use Case, say e.g. Photography and then pick the performance class you need and the Configurator will configure a complete computer for you, optimized for this Use Case and Performance class.
+Yes! Learning how to choose components for a DIY computer is time consuming. This is why we created a shortcut for you. Go to the V²Configurator and open the Wizard. Pick your Field of Application, say e.g. Photography and then pick the Main Use and the Configurator will custom build a complete computer for you, optimized for your Use Case and Performance class.
 
 
 # How this Article works

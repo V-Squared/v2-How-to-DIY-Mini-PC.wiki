@@ -58,29 +58,29 @@ Short advice which CPU to choose for which purpose
 # CPU Comparison
 
 ## CPU Comparison Table
-| CPU Feature         |Entry Level|Mid Range|High End |
-|:--------------------|:-------:|:-------:|:-------:|
-| Model►Name          |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[Z170M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157651)|
-| Model►Brand         |MSI      |ASRock   |ASRock   |
-| Model►Series        |Mini-ITX |Mini-ITX |Mini-ITX |
-| Model►Core Name     |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
-| Model►# of Cores    | $35     | $55     |$129     | 
-| Perf►Clock          |AMD      |Intel    |Intel    |
+| CPU Feature         |Entry Level|Mid Range|Mid Range | High End |Extreme |
+|:--------------------|:-------:|:-------:|:-------:| :-------:| :-------:|
+| Model►Name          |         |         |         |          |          |
+| Model►Brand         |      |   |  |  |  |
+| Model►Series        | | | |  |  |
+| Model►Core Name     |  |  |  |  |   |
+| Model►# of Cores    |     |      |    |  |  |
+| Perf►Clock          |      |    |    |  |  |
 | Perf►L2 Cache       |         |         |         |
-| Perf►L3 Cache       |AM1 (*2) |LGA 1150 (*3) |LGA 1151 (*4) |
-| Perf►CPU Bench      |No       |No       |Yes      | 
-| Perf►GPU Bench      |No       |No       |Yes      | 
-| Perf►Quick Video    |No       |No       |Yes      |
-| Perf►Max Resolution |2        |2        |4        |
-| Perf►Overclocking   |32 GB    |16 GB    |32 GB    |
-| Misc►Socket         |DDR3     |DDR3     |DDR4     |
-| Misc►Power TDP      |1600 MHz |1600 MHz |3200 MHz |
-| Misc►Boxed Cooler   |No       |No       |Yes      | 
-| Mem►Max Size        |Yes      |No       |Yes (*5) | 
-| Mem►Type            |4        |6        |6        |
-| Mem►Speed           |3        |3        |3        |
-| Disk►Hybrid Disk    |UHD@30Hz |1080p@60Hz|UHD@60Hz|
-| Disk►RAID5          |UHD@30Hz |1080p@60Hz|UHD@60Hz|
+| Perf►L3 Cache       | | | |  |  |
+| Perf►CPU Bench      |      |       |      |  |  |
+| Perf►GPU Bench      |      |       |      |  | |
+| Perf►Quick Video    |       |       |      |  |  |
+| Perf►Max Resolution |        |        |        |  |  |
+| Perf►Overclocking   |   |    |    |  |   |
+| Misc►Socket         |    |     |     |  |  |
+| Misc►Power TDP      | | | |  |  |
+| Misc►Boxed Cooler   |       |       |      |   |  |
+| Mem►Max Size        |     |       | |   |  |
+| Mem►Type            |        |        |        |  |  |
+| Mem►Speed           |        |        |        |  |  |
+| Disk►Hybrid Disk    | |||  |  |
+| Disk►RAID5          | |||  |  |
 
 ### 3 Tables
 [ML] Build 3 Comparison Tables:

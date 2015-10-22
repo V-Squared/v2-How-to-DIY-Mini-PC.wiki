@@ -60,16 +60,16 @@ Short advice which CPU to choose for which purpose
 ## CPU Comparison Table
 | CPU Feature         |Entry Level|Mid Range|Mid Range | High End |Extreme |
 |:--------------------|:-------:|:-------:|:-------:| :-------:| :-------:|
-| Model►Name          |         |         |         |          |          |
-| Model►Brand         |      |   |  |  |  |
-| Model►Series        | | | |  |  |
-| Model►Core Name     |  |  |  |  |   |
-| Model►# of Cores    |     |      |    |  |  |
-| Perf►Clock          |      |    |    |  |  |
-| Perf►L2 Cache       |         |         |         |
-| Perf►L3 Cache       | | | |  |  |
-| Perf►CPU Bench      |      |       |      |  |  |
-| Perf►GPU Bench      |      |       |      |  | |
+| Model►Name          |Sempron 2650|         |         |          |          |
+| Model►Brand         |AMD         |   |  |  |  |
+| Model►Series        |Sempron     | | |  |  |
+| Model►Core Name     |Kabini      |  |  |  |   |
+| Model►# of Cores    |Dual-Core   |      |    |  |  |
+| Perf►Clock          |1.4 GHz     |    |    |  |  |
+| Perf►L2 Cache       |1MB         |         |         |
+| Perf►L3 Cache       |   | | |  |  |
+| Perf►CPU Bench      |900         |       |      |  |  |
+| Perf►GPU Bench      |280         |       |      |  | |
 | Perf►Quick Video    |       |       |      |  |  |
 | Perf►Max Resolution |        |        |        |  |  |
 | Perf►Overclocking   |   |    |    |  |   |

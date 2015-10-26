@@ -58,29 +58,29 @@ Short advice which CPU to choose for which purpose
 # CPU Comparison
 
 ## CPU Comparison Table
-| CPU Feature         |Entry Level|Mid Range|Mid Range | High End |Extreme |
-|:--------------------|:-------:|:-------:|:-------:| :-------:| :-------:|
-| Model►Name          |Sempron 2650|         |         |          |          |
-| Model►Brand         |AMD         |   |  |  |  |
-| Model►Series        |Sempron     | | |  |  |
-| Model►Core Name     |Kabini      |  |  |  |   |
-| Model►# of Cores    |Dual-Core   |      |    |  |  |
-| Perf►Clock          |1.4 GHz     |    |    |  |  |
-| Perf►L2 Cache       |1MB         |         |         |
-| Perf►L3 Cache       |   | | |  |  |
-| Perf►CPU Bench      |900         |       |      |  |  |
-| Perf►GPU Bench      |280         |       |      |  | |
-| Perf►Quick Video    |       |       |      |  |  |
-| Perf►Max Resolution |        |        |        |  |  |
-| Perf►Overclocking   |   |    |    |  |   |
-| Misc►Socket         |    |     |     |  |  |
-| Misc►Power TDP      | | | |  |  |
-| Misc►Boxed Cooler   |       |       |      |   |  |
-| Mem►Max Size        |     |       | |   |  |
-| Mem►Type            |        |        |        |  |  |
-| Mem►Speed           |        |        |        |  |  |
-| Disk►Hybrid Disk    | |||  |  |
-| Disk►RAID5          | |||  |  |
+| CPU Feature         |Entry CPU Value|Entry CPU Performance|Mid CPU Value|Mid CPU Performance|High CPU Value|High CPU Performance|
+|:--------------------|:-------:  |:-------:  |:-------:  | :-------:  | :-------:  | :-------:  |
+| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|i3-4160|i5-6500|i7-6700K|
+| Model►Brand         |AMD        |AMD        |Intel      |  |  |
+| Model►Series        |Sempron    |Athlon     |Pentium    |  |  |
+| Model►Core Name     |Kabini     |Kabini     |Haswell    |  |   |
+| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |  |  |
+| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |  |  |
+| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |
+| Perf►L3 Cache       |None       |None       |3MB        |  |  |
+| Perf►CPU Bench      |900        |2589       |3341       |  |  |
+| Perf►GPU Bench      |280        |361        |           |  | |
+| Perf►Quick Video    |           |           |Yes        |  |  |
+| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|  |  |
+| Perf►Overclocking   |           |           |           |  |   |
+| Misc►Socket         |AM1        |AM1        |LGA 1150   |  |  |
+| Misc►Power TDP      |25W        |25W        |53 W       |  |  |
+| Misc►Boxed Cooler   |           |           |           |   |  |
+| Mem►Max Size        |           |           |32 GB      |   |  |
+| Mem►Type            |DDR3       |DDR3       |DDR3       |  |  |
+| Mem►Speed           |1333       |1600       |1333       |  |  |
+| Disk►Hybrid Disk    |           |           |           |  |  |
+| Disk►RAID5          |           |           |           |  |  |
 
 ### 3 Tables
 [ML] Build 3 Comparison Tables:

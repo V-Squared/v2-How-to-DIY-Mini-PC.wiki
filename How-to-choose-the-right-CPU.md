@@ -59,26 +59,26 @@ Short advice which CPU to choose for which purpose
 
 ## CPU Comparison Table
 | CPU Feature         |Entry CPU Value|Entry CPU Performance|Mid CPU Value|Mid CPU Performance|High CPU Value|High CPU Performance|
-|:--------------------|:-------:  |:-------:  |:-------:  | :-------:  | :-------:  | :-------:  |
-| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|[i3-4160](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117447&cm_re=i3-4160-_-19-117-447-_-Product)|i5-6500|i7-6700K|
-| Model►Brand         |AMD        |AMD        |Intel      |Intel       |  |
-| Model►Series        |Sempron    |Athlon     |Pentium    |Core i3     |  |
-| Model►Core Name     |Kabini     |Kabini     |Haswell    |Haswell     |   |
-| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |Dual-Core   |  |
-| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |3.6 GHz     |  |
-| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |2 x 256KB   |
-| Perf►L3 Cache       |None       |None       |3MB        |3MB         |  |
-| Perf►CPU Bench      |900        |2589       |3341       |5041        |  |
-| Perf►GPU Bench      |280        |361        |           |546         | |
-| Perf►Quick Video    |           |           |Yes        |Yes         |  |
-| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|4096 x 2304 |  |
-| Perf►Overclocking   |           |           |           |            |   |
-| Misc►Socket         |AM1        |AM1        |LGA 1150   |LGA 1150    |  |
-| Misc►Power TDP      |25W        |25W        |53W        |54W         |  |
-| Misc►Boxed Cooler   |           |           |           |   |  |
-| Mem►Max Size        |           |           |32 GB      |32 GB       |  |
-| Mem►Type            |DDR3       |DDR3       |DDR3       |DDR3        |  |
-| Mem►Speed           |1333       |1600       |1333       |1600        |  |
+|:--------------------|:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |
+| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|[i3-4160](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117447&cm_re=i3-4160-_-19-117-447-_-Product)|[i5-6500](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117563&cm_re=i5-6500-_-19-117-563-_-Product)|[i7-6700K](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117559&cm_re=i7-6700K-_-19-117-559-_-Product)|
+| Model►Brand         |AMD        |AMD        |Intel      |Intel      |Intel      |Intel      |
+| Model►Series        |Sempron    |Athlon     |Pentium    |Core i3    |Core i5    |Core i7    |
+| Model►Core Name     |Kabini     |Kabini     |Haswell    |Haswell    |Skylake    |Skylake    |
+| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |Dual-Core  |Quad-Core  |Quad-Core  |
+| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |3.6 GHz    |3.2 GHz    |4.0 GHz    |
+| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |2 x 256KB  |4 x 256KB  |4 x 256KB  |
+| Perf►L3 Cache       |None       |None       |3MB        |3MB        |6MB shared |8MB shared|
+| Perf►CPU Bench      |900        |2589       |3341       |5041       |7050       |11000      |
+| Perf►GPU Bench      |280        |361        |           |546        |1128       |1128       |
+| Perf►Quick Video    |-          |-          |Yes        |Yes        |Yes        |Yes        |
+| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|4096 x 2304|4096 x 2304|4096 x 2304|
+| Perf►Overclocking   |Yes        |Yes        |-          |Yes        |Yes        |Yes        |
+| Misc►Socket         |AM1        |AM1        |LGA 1150   |LGA 1150   |LGA1151    |LGA1151    |
+| Misc►Power TDP      |25W        |25W        |53W        |54W        |65W        |91W        |
+| Misc►Boxed Cooler   |Included   |Included   |Included   |Included   |Included   |Not included|
+| Mem►Max Size        |-          |-         |32 GB      |32 GB      |64 GB      |64 GB      |
+| Mem►Type            |DDR3       |DDR3       |DDR3-1333, DDR3L-1333 @ 1.5V|DDR3-1333/1600, DDR3L-1333/1600 @ 1.5V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|
+| Mem►Speed           |1333       |1600       |DDR3-1333, DDR3L-1333|DDR3-1333/1600, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|
 | Disk►Hybrid Disk    |           |           |           |  |  |
 | Disk►RAID5          |           |           |           |  |  |
 

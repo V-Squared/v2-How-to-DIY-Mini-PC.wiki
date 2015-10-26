@@ -56,5 +56,8 @@ Short advice which CPU to choose for which purpose
 # CPU Comparison
 
 ## CPU Comparison Table
-| CPU Feature         |Entry CPU Value|Entry CPU Performance|Mid CPU Value|Mid CPU Performance|High CPU Value|High CPU Performance|
-|:--------------------|:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |
+| CPU Feature         |DDR3       |DDR4       |
+|:--------------------|:-------:  |:-------:  |
+|Speed(MHz)           |1600       |           |
+|MoBo                 |Entry&Mid  |High       |
+|Max Size             |16 GB      |32 GB      |

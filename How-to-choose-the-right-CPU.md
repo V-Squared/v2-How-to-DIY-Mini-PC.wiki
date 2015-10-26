@@ -60,25 +60,25 @@ Short advice which CPU to choose for which purpose
 ## CPU Comparison Table
 | CPU Feature         |Entry CPU Value|Entry CPU Performance|Mid CPU Value|Mid CPU Performance|High CPU Value|High CPU Performance|
 |:--------------------|:-------:  |:-------:  |:-------:  | :-------:  | :-------:  | :-------:  |
-| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|i3-4160|i5-6500|i7-6700K|
-| Model►Brand         |AMD        |AMD        |Intel      |  |  |
-| Model►Series        |Sempron    |Athlon     |Pentium    |  |  |
-| Model►Core Name     |Kabini     |Kabini     |Haswell    |  |   |
-| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |  |  |
-| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |  |  |
-| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |
-| Perf►L3 Cache       |None       |None       |3MB        |  |  |
-| Perf►CPU Bench      |900        |2589       |3341       |  |  |
-| Perf►GPU Bench      |280        |361        |           |  | |
-| Perf►Quick Video    |           |           |Yes        |  |  |
-| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|  |  |
-| Perf►Overclocking   |           |           |           |  |   |
-| Misc►Socket         |AM1        |AM1        |LGA 1150   |  |  |
-| Misc►Power TDP      |25W        |25W        |53 W       |  |  |
+| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|[i3-4160](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117447&cm_re=i3-4160-_-19-117-447-_-Product)|i5-6500|i7-6700K|
+| Model►Brand         |AMD        |AMD        |Intel      |Intel       |  |
+| Model►Series        |Sempron    |Athlon     |Pentium    |Core i3     |  |
+| Model►Core Name     |Kabini     |Kabini     |Haswell    |Haswell     |   |
+| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |Dual-Core   |  |
+| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |3.6 GHz     |  |
+| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |2 x 256KB   |
+| Perf►L3 Cache       |None       |None       |3MB        |3MB         |  |
+| Perf►CPU Bench      |900        |2589       |3341       |5041        |  |
+| Perf►GPU Bench      |280        |361        |           |546         | |
+| Perf►Quick Video    |           |           |Yes        |Yes         |  |
+| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|4096 x 2304 |  |
+| Perf►Overclocking   |           |           |           |            |   |
+| Misc►Socket         |AM1        |AM1        |LGA 1150   |LGA 1150    |  |
+| Misc►Power TDP      |25W        |25W        |53W        |54W         |  |
 | Misc►Boxed Cooler   |           |           |           |   |  |
-| Mem►Max Size        |           |           |32 GB      |   |  |
-| Mem►Type            |DDR3       |DDR3       |DDR3       |  |  |
-| Mem►Speed           |1333       |1600       |1333       |  |  |
+| Mem►Max Size        |           |           |32 GB      |32 GB       |  |
+| Mem►Type            |DDR3       |DDR3       |DDR3       |DDR3        |  |
+| Mem►Speed           |1333       |1600       |1333       |1600        |  |
 | Disk►Hybrid Disk    |           |           |           |  |  |
 | Disk►RAID5          |           |           |           |  |  |
 

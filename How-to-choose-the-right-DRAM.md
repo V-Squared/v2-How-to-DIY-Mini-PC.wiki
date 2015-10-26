@@ -58,6 +58,6 @@ Short advice which CPU to choose for which purpose
 ## CPU Comparison Table
 | CPU Feature         |DDR3       |DDR4       |
 |:--------------------|:-------:  |:-------:  |
-|Speed(MHz)           |1600       |           |
+|Speed(MHz)           |1600       |2133       |
 |MoBo                 |Entry&Mid  |High       |
 |Max Size             |16 GB      |32 GB      |

@@ -79,11 +79,11 @@ Short advice which CPU to choose for which purpose
 | Mem►Max Size        |-          |-         |32 GB      |32 GB      |64 GB      |64 GB      |
 | Mem►Type            |DDR3       |DDR3       |DDR3-1333, DDR3L-1333 @ 1.5V|DDR3-1333/1600, DDR3L-1333/1600 @ 1.5V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|
 | Mem►Speed           |1333       |1600       |DDR3-1333, DDR3L-1333|DDR3-1333/1600, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|
-| Disk►Hybrid Disk    |           |           |           |  |  |
-| Disk►RAID5          |           |           |           |  |  |
+| Disk►Hybrid Disk    |-          |-          |-           |-           |Yes  |Yes   |
+| Disk►RAID5          |-          |-          |-           |-           |Yes  |Yes   |
 
-### 3 Tables
-[ML] Build 3 Comparison Tables:
+###  Table
+[ML] Build Comparison Tables:
 
 - Entry Level CPUs
 - Mid Range CPUs

@@ -46,18 +46,30 @@ This Article is providing choices of CPUs divided into three performance classes
 ## Side by side comparison
 We have selected 8 memory's configuration covering the range from lowest cost to most powerful. We put them into one table for easy side by side comparison. All features are explained in another table.
 
-## Assign CPUs to Use Cases
+## Assign Memory to Use Cases
 To make picking a memory's configuration easier the V²Configurator simply asks you about your Field of Application and Main Use Case and then picks the right memory for you.
 
 ## Advice
-Short advice which CPU to choose for which purpose
+Short advice which Memory to choose for which purpose
 
 
-# CPU Comparison
+# Memory Comparison
 
-## CPU Comparison Table
-| CPU Feature         |DDR3       |DDR4       |
-|:--------------------|:-------:  |:-------:  |
-|Speed(MHz)           |1600       |2133       |
-|MoBo                 |Entry&Mid  |High       |
-|Max Size             |16 GB      |32 GB      |
+## Memory Comparison Table
+| Memory Feature          |DDR3       |DDR4     |
+|:--------------------    |:-------:  |:-------:|
+|Perf►Speed(MHz)          |1600       |2133     |
+|Perf►Overclock Speed(MHz)|1600       |3200     |
+|Perf►Max Size            |16 GB      |32 GB    |
+|Misc►MoBo                |Entry&Mid  |High     |
+
+## Memory Features explained
+| Memory Feature          |Feature explained|
+|:--------------          |:-------:        |
+|Perf►Speed(MHz)          |Max Clock Speed of Memory|
+|Perf►Overclock Speed(MHz)|Max Clock Speed of Memory when CPU Overclocking|
+|Perf►Max Size            |Max Size of Memory|
+|Misc►MoBo                |Match MoBo|
+
+## CPU overclock and Memory speed
+In [the datasheet of the CPU](http://ark.intel.com/products/88195/Intel-Core-i7-6700K-Processor-8M-Cache-up-to-4_20-GHz), it say the memory type is DDR4-1866/2133, so for CPU normal using, we only can use DDR4-1866/2133 memory. If you want to use more faster memory, you need to overclock the CPU and you can use up to DDR4-3200 memory after CPU overclocking.

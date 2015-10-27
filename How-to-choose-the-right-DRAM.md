@@ -82,16 +82,19 @@ Short advice which Memory to choose for which purpose
 [32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233871)-$275
 
 ## Choose thinking
-2 GB DDR3
-4 GB DDR3
-8 GB DDR3
-16 GB DDR3
-### The High end MoBo we recommend support these memory speed: 3200+*(*OC)/ 2933*/ 2800*/ 2400*/ 2133
-4 GB DDR4
-8 GB DDR4
-[16 GB DDR4]()
-[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820232090) 2933 do not exist in newegg, so we only have two choice: 3200, 2800 and 2400.
+### The High Entry and Mid MoBo we recommend support these memory DDR3 1600
+-2 GB DDR3
+-4 GB DDR3
+-8 GB DDR3
+-16 GB DDR3
+### The High end MoBo we recommend support these memory DDR4 3200+*(*OC)/ 2933*/ 2800*/ 2400*/ 2133
+-4 GB DDR4
+-8 GB DDR4
+-[16 GB DDR4]()
+-[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820232090) 2933 do not exist in newegg, so we only have two choice: 3200, 2800 and 2400.
  
-
-## Memory speed and CPU overclock
+## About Memory
+### Memory speed and CPU overclock
 In [the datasheet of the CPU](http://ark.intel.com/products/88195/Intel-Core-i7-6700K-Processor-8M-Cache-up-to-4_20-GHz), it say the memory type is DDR4-1866/2133, so for CPU normal using, we only can use DDR4-1866/2133 memory. If you want to use more faster memory, you need to overclock the CPU and you can use up to DDR4-3200 memory after CPU overclocking.
+
+### One stick memory VS Two sticks memory

@@ -74,14 +74,14 @@ Short advice which Memory to choose for which purpose
 - 16 GB DDR4-$135-???
 - 32 GB DDR4-$255-???
 
-## Choose thinking
+## Choice thinking
 ### The Entry and Mid MoBo we recommend support these memory DDR3 1600
 - [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) the cheapest one, I choose one memory stick for this, because the price of 1 GB memory is the same as 2 GB memory 
 - [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231277) the most common one
 - [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231314) the most common one
 - [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231568) the most common one
 
-### The High end MoBo we recommend support these memory DDR4 3200+*(*OC)/ 2933*/ 2800*/ 2400*/ 2133
+### The High end MoBo we recommend support these memory DDR4 3200+*(*OC) / 2933*/ 2800*/ 2400*/ 2133
 - [4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148856) This is the most common one in NewEgg and there is not 2 GB DDR4 memory exist in Newegg, so I choose 1 pcs 4 GB DDR4 memory 
 - [8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231886) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and we only slower 33%, can save 35% memory 
 - [16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231902) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and most common in NewEgg

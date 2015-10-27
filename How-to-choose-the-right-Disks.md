@@ -1,7 +1,8 @@
 Table of Contents
 
 # Boot Disk
-## We choose SSD for the Boot Disk, because it is simply more faster than the HD
+## Which type of Disk we choose for Boot Disk? 
+We choose SSD for the Boot Disk, because it is simply more faster than the HD
  
 ## Comparison Table
 ## Boot Disk Comparison Table

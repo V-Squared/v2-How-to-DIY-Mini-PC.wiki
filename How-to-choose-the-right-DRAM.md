@@ -90,7 +90,7 @@ Short advice which Memory to choose for which purpose
 4 GB DDR4
 8 GB DDR4
 [16 GB DDR4]()
-[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) 2933 do not exist in newegg, so we only have two choice: 2800 and 2400.
+[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820232090) 2933 do not exist in newegg, so we only have two choice: 3200, 2800 and 2400.
  
 
 ## Memory speed and CPU overclock

@@ -4,17 +4,20 @@
         The problem this article solves
         How this Article solves the problem
         Is there an easier way    
-    How this Article works
-        Memory Classes
+    How this Article works        
         Side by side comparison
         Assign Memory to Use Cases       
         Advice
     Memory Comparison
-        Comparison Table
-        Advice for choosing a CPU
-        CPU Features explained
-
-
+        Memory Comparison Table
+        Memory Features explained
+        List of Memory
+        Choose thinking
+    Advice
+        Memory speed and CPU overclock
+        Dual-channel memory architecture
+        Advice for choosing a Memory
+        Reference
 
 # Introduction
 
@@ -33,15 +36,6 @@ Yes! Learning how to choose components for a DIY computer is time consuming. Thi
 
 
 # How this Article works
-## Memory Classes
-
-This Article is providing choices of CPUs divided into three performance classes:
-
-1. **Entry Level:** Total cost of Computer: $200+
-2. **Mid Range:** Total cost of Computer: $500+
-3. **High End:** Total cost of Computer: $1000+
-
-
 
 ## Side by side comparison
 We have selected 8 memory's configuration covering the range from lowest cost to most powerful. We put them into one table for easy side by side comparison. All features are explained in another table.
@@ -51,7 +45,6 @@ To make picking a memory's configuration easier the V²Configurator simply asks 
 
 ## Advice
 Short advice which Memory to choose for which purpose
-
 
 # Memory Comparison
 
@@ -72,29 +65,39 @@ Short advice which Memory to choose for which purpose
 |Misc►MoBo                |Match MoBo|
 
 ## List of Memory
-2 GB DDR3
-4 GB DDR3
-8 GB DDR3
-16 GB DDR3
-4 GB DDR4
-8 GB DDR4
-16 GB DDR4
-[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233871)-$275
+- 2 GB DDR3-$13-???
+- 4 GB DDR3-$28-???
+- 8 GB DDR3-$47-???
+- 16 GB DDR3-$80-???
+- 4 GB DDR4-$27-???
+- 8 GB DDR4-$54-???
+- 16 GB DDR4-$135-???
+- 32 GB DDR4-$255-???
 
 ## Choose thinking
-### The High Entry and Mid MoBo we recommend support these memory DDR3 1600
--2 GB DDR3
--4 GB DDR3
--8 GB DDR3
--16 GB DDR3
+### The Entry and Mid MoBo we recommend support these memory DDR3 1600
+- [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) the cheapest one, I choose one memory stick for this, because the price of 1 GB memory is the same as 2 GB memory 
+- [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231277) the most common one
+- [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231314) the most common one
+- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231568) the most common one
+
 ### The High end MoBo we recommend support these memory DDR4 3200+*(*OC)/ 2933*/ 2800*/ 2400*/ 2133
--4 GB DDR4
--8 GB DDR4
--[16 GB DDR4]()
--[32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820232090) 2933 do not exist in newegg, so we only have two choice: 3200, 2800 and 2400.
+- [4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148856) This is the most common one in NewEgg and there is not 2 GB DDR4 memory exist in Newegg, so I choose 1 pcs 4 GB DDR4 memory 
+- [8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231886) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and we only slower 33%, can save 35% memory 
+- [16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231902) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and most common in NewEgg
+- [32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) 3200 is out of stock in newegg, 2933 and do not exist in newegg, so we only have two choice: 2800, 2400 and 2133. I choose 2400, because if I choose 2800, I need to spend 18% more memory, only get 17% speed faster. 
+
+## Advice
  
-## About Memory
-### Memory speed and CPU overclock
+## Memory speed and CPU overclock
 In [the datasheet of the CPU](http://ark.intel.com/products/88195/Intel-Core-i7-6700K-Processor-8M-Cache-up-to-4_20-GHz), it say the memory type is DDR4-1866/2133, so for CPU normal using, we only can use DDR4-1866/2133 memory. If you want to use more faster memory, you need to overclock the CPU and you can use up to DDR4-3200 memory after CPU overclocking.
 
-### One stick memory VS Two sticks memory
+### Dual-channel memory architecture
+Dual-channel memory architecture is a technology that increases the data transfer rate between the DRAM memory and the memory controller by adding more channels of communication between them. Theoretically this multiplies the data rate by exactly the number of channels present. Dual-channel memory employs two channels.
+The dual-channel architectures work by increasing the number of data wires available in the memory bus, doubling the available bandwidth. So two memory stick will be faster than one memory stick
+
+### Advice for choosing a Memory
+
+### Reference
+- [Wikipedia►Multi-channel memory architecture](https://en.wikipedia.org/wiki/Multi-channel_memory_architecture)
+- [Everything You need to know about the multi-channel memory architecture](http://www.hardwaresecrets.com/everything-you-need-to-know-about-the-dual-triple-and-quad-channel-memory-architectures/2/)

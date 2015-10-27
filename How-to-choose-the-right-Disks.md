@@ -42,11 +42,12 @@ Table of Contents
 |Misc►Features        |Low power consumption and quiet|Small NAS System|Inspiring performance|
 
 ## List of Data Disk
-- [HDD 2.5" 2TB Green](http://www.newegg.com/Product/Product.aspx?Item=9SIA0AJ35D7414)-$119
-- [HDD 3.5" 4TB Green](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236604)-$132
-- [HDD 3.5" 4TB Red](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236599)-$149
-- [HDD 3.5" 4TB Black](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236622)-$199
+- [HDD 2.5" 2TB Green](http://www.newegg.com/Product/Product.aspx?Item=9SIA0AJ35D7414)-$119-???
+- [HDD 3.5" 4TB Green](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236604)-$132-???
+- [HDD 3.5" 4TB Red](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236599)-$149-???
+- [HDD 3.5" 4TB Black](http://www.newegg.com/Product/Product.aspx?Item=N82E16822236622)-$199-???
 
 ## Why we choose WD HD? 
 
+## Advice
 

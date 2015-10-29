@@ -69,10 +69,10 @@ Short advice which Memory to choose for which purpose
 - DDR3 4GB-$27-2 x 2GB Crucial 1600
 - DDR3 8GB-$38-2 x 4GB G.SKILL 1600
 - DDR3 16GB-$78-2 x 8GB G.SKILL 1600
-- 4 GB DDR4-$27-1 x 4GB Crucial 2400
-- 8 GB DDR4-$54-???
-- 16 GB DDR4-$135-???
-- 32 GB DDR4-$255-???
+- DDR4 4GB-$27-1 x 4GB Crucial 2400
+- DDR4 8GB-$54-2 x 4GB G.SKILL 2400
+- DDR4 16GB-$135-2 x 8GB G.SKILL 3200
+- DDR4 32GB-$255-2 x 16GB CORSAIR 2400
 
 ## Choice thinking
 ### The Entry and Mid MoBo we recommend support these memory DDR3 1600

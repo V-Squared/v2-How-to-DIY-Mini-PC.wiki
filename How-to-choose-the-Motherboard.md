@@ -55,26 +55,26 @@ Short advice which motherboard to choose for which purpose
 ## Comparison Table
 | MoBo Feature        |Entry Level|Mid Range|High End |
 |:--------------------|:-------:|:-------:|:-------:|
-| MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[Z170M-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157651)|
-| MoBo►Brand          |MSI      |ASRock   |ASRock   |
+| MoBo►Name           |[MSI AM1](http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759)|[H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451)|[GA-Z170N-Gaming 5 (rev. 1.0)](http://www.newegg.com/Product/Product.aspx?Item=N82E16813128846)|
+| MoBo►Brand          |MSI      |ASRock   |GIGABYTE |
 | MoBo►Form Factor    |Mini-ITX |Mini-ITX |Mini-ITX |
-| MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[Z97](http://ark.intel.com/products/82012/Intel-DH82Z97-PCH)|
-| MoBo►Price          | $35     | $55     |$129     | 
+| MoBo►Chip           |N/A (*1)|[H81](http://ark.intel.com/products/75016/Intel-DH82H81-PCH)|[Z170](http://ark.intel.com/products/90591/Intel-GL82Z170-PCH)|
+| MoBo►Price          | $35     | $55     |$165     | 
 | CPU►intel/AMD       |AMD      |Intel    |Intel    |
 | CPU►Max Benchmark   |         |         |         |
 | CPU►Socket Name     |AM1 (*2) |LGA 1150 (*3) |LGA 1151 (*4) |
 | CPU►Overclock       |No       |No       |Yes      | 
 | Disk►Hybrid Disk    |No       |No       |Yes      | 
 | Disk►RAID5          |No       |No       |Yes      |
-| Disk►Qty SATA Ports |2        |2        |4        |
+| Disk►Qty SATA Ports |2        |2        |6        |
 | Mem►Max size        |32 GB    |16 GB    |32 GB    |
 | Mem►Type            |DDR3     |DDR3     |DDR4     |
-| Mem►Speed           |1600 MHz |1600 MHz |3200 MHz |
+| Mem►Speed           |1600 MHz |1600 MHz |3333MHz(O.C.)
 | I/O►WLan            |No       |No       |Yes      | 
-| I/O►mPCIe socket    |Yes      |No       |Yes (*5) | 
-| I/O►Qty USB ports   |4        |6        |6        |
-| Display►Qty Ports   |3        |3        |3        |
-| Display►UHD (*6) Support|UHD@30Hz |1080p@60Hz|UHD@60Hz  |
+| I/O►mPCIe socket    |Yes(*5)  |No       |No       | 
+| I/O►Qty USB ports   |4        |6        |5        |
+| Display►Qty Ports   |3        |3        |2        |
+| Display►UHD (*6) Support|UHD@30Hz |1080p@60Hz|UHD@24 Hz  |
 
 - (*1) All Motherboard IO is integrated into AM1 CPU. Thus no MoBo Chip needed.
 - (*2) AM1 CPU have by far lowest cost and power consumption. But maximum performance is limited to about same performance as a high end tablet.

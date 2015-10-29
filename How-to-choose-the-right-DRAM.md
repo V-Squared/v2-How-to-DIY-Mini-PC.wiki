@@ -65,11 +65,11 @@ Short advice which Memory to choose for which purpose
 |Misc►MoBo                |Match MoBo|
 
 ## List of Memory
-- 2 GB DDR3-$13-???
-- 4 GB DDR3-$28-???
-- 8 GB DDR3-$47-???
-- 16 GB DDR3-$80-???
-- 4 GB DDR4-$27-???
+- DDR3 2GB-$13-1 x 2GB Kingston 1600
+- DDR3 4GB-$27-2 x 2GB Crucial 1600
+- DDR3 8GB-$38-2 x 4GB G.SKILL 1600
+- DDR3 16GB-$78-2 x 8GB G.SKILL 1600
+- 4 GB DDR4-$27-1 x 4GB Crucial 2400
 - 8 GB DDR4-$54-???
 - 16 GB DDR4-$135-???
 - 32 GB DDR4-$255-???
@@ -77,12 +77,12 @@ Short advice which Memory to choose for which purpose
 ## Choice thinking
 ### The Entry and Mid MoBo we recommend support these memory DDR3 1600
 - [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) the cheapest one, I choose one memory stick for this, because the price of 1 GB memory is the same as 2 GB memory 
-- [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231277) the most common one
-- [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231314) the most common one
-- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231568) the most common one
+- [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148758) without heatsink one and check
+- [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231546) the one with low profile heatsink
+- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231558) the one with low profile heatsink
 
 ### The High end MoBo we recommend support these memory DDR4 3200+*(*OC) / 2933*/ 2800*/ 2400*/ 2133
-- [4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148856) This is the most common one in NewEgg and there is not 2 GB DDR4 memory exist in Newegg, so I choose 1 pcs 4 GB DDR4 memory 
+- [4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148862) This is the most common one in NewEgg and there is not 2 GB DDR4 memory exist in Newegg, so I choose 1 pcs 4 GB DDR4 memory 
 - [8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231886) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and we only slower 33%, can save 35% memory 
 - [16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231902) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and most common in NewEgg
 - [32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) 3200 is out of stock in newegg, 2933 and do not exist in newegg, so we only have two choice: 2800, 2400 and 2133. I choose 2400, because if I choose 2800, I need to spend 18% more memory, only get 17% speed faster. 

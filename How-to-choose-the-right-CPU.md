@@ -117,7 +117,7 @@ Disk►RAID5
 
 ### List of CPUs (with Tag Lines)
 - [Sempron-2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367) $31US  - AMD - Entry Level
-- [Athlon 5350]() $  - AMD - Fast Entry Level
+- [Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364) $50  - AMD - Fast Entry Level
 - [Pentium-G3250] $57  - Intel - Mid Range
 - [i3-4160] $125   - Intel - Fast Mid Range
 - [i5-6500] $205  - Intel - High End

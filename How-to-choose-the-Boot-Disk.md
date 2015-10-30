@@ -85,10 +85,10 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 
 
 # Choice of Boot Disk
-- SATA3 SSD 120GB-$50 - Kingston - SSDNow V300 Series - SV300S37A/120G
-- SATA3 SSD 250GB-$96 - Samsung - 850 EVO- MZ-75E250B/AM
-- SATA3 SSD 500GB- $173 - Samsung - 850 EVO - MZ-7KE512BW
-- SATA3 SSD 1TB- $366 - Samsung - 850 EVO - MZ-75E1T0B/AM
+- SATA3 2.5" SSD 120GB-$50 - Kingston - SSDNow V300 Series - SV300S37A/120G
+- SATA3 2.5" SSD 250GB-$96 - Samsung - 850 EVO- MZ-75E250B/AM
+- SATA3 2.5" SSD 500GB- $173 - Samsung - 850 EVO - MZ-7KE512BW
+- SATA3 2.5" SSD 1TB- $366 - Samsung - 850 EVO - MZ-75E1T0B/AM
 - NVME M.2 SSD 256 GB - $200 -  Samsung - 950 Pro - MZ-V5P256BW
 - NVME M.2 SSD  512 GB - $350 -  Samsung - 950 Pro - MZ-V5P512BW
 - NVME PCIe SSD 400 GB - $ 370 - Intel - 750 - SSDPEDMW400G4X1
@@ -99,20 +99,20 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 | Disk       | Read Speed | Write Speed | Read IOPS  | Write IOPS  |
 |-----------:|:----------:|:-----------:|:----------:|:-----------:|
 |Average HDD        | 150 MB/s | 150 MB/s | 0.1K     | 0.1K        |
-|SATA3 SSD 120GB    | 450 MB/s | 450 MB/s | 85K      | 55K         |
-|SATA3 SSD 250GB    | 540 MB/s | 520 MB/s | 197K     | 88K         |
-|SATA3 SSD 500GB    | 540 MB/s | 520 MB/s | 98k      | 90K         |
-|SATA3 SSD 1TB      | 540 MB/s | 520 MB/s | 98k      | 90K         |
+|SATA3 2.5" SSD 120GB| 450 MB/s | 450 MB/s | 85K      | 55K         |
+|SATA3 2.5" SSD 250GB| 540 MB/s | 520 MB/s | 197K     | 88K         |
+|SATA3 2.5" SSD 500GB| 540 MB/s | 520 MB/s | 98k      | 90K         |
+|SATA3 2.5" SSD 1TB |  540 MB/s | 520 MB/s | 98k      | 90K         |
 |NVME M.2 SSD 256GB | 2.2 GB/s | 900 MB/s | 270k     | 85K         |
 |NVME M.2 SSD 512GB | 2.5 GB/s | 1.5 GB/s | 300k     | 110K        |
 |NVME PCIe SSD 400GB| 2.2 GB/s | 900 MB/s | 430k     | 230k        |
 |NVME PCIe SSD 800GB| 2.1 GB/s | 800 MB/s | 420k     | 210k        |
 
 ## Choice / Links / Reasoning
-- [SATA3 SSD 120GB](http://www.newegg.com/Product/Product.aspx?Item=0D9-0021-00005) The cheapest one in NewEgg
-- [SATA3 SSD 250GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Common choice, good value, high speed, from SSD Leader Samsung
-- [SATA3 SSD 500GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02DV8166) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
-- [SATA3 SSD 1TB](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K2GN1593) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
+- [SATA3 2.5" SSD 120GB](http://www.newegg.com/Product/Product.aspx?Item=0D9-0021-00005) The cheapest one in NewEgg
+- [SATA3 2.5" SSD 250GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Common choice, good value, high speed, from SSD Leader Samsung
+- [SATA3 2.5" SSD 500GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02DV8166) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
+- [SATA3 2.5" SSD 1TB](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K2GN1593) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
 - [NVME M.2 SSD 256 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820147466) Newest, fastest M2 from SSD leader Samsung. 3 x faster than SATA 3
 - [NVME M.2 SSD 512 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820147467) Newest, fastest M2 from SSD leader Samsung 4 x faster than SATA 3
 - [NVME PCIe SSD 400 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820167359) Best value server grade SSD. Extremely fast for Database or Web Server Apps.

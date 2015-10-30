@@ -137,6 +137,9 @@ Disk►RAID5
 ### Sempron-2650
 Choose this CPU if you are looking for the lowest cost or for the lowest power consumption. You can even turn off one of the two cores and the whole system will use 6W only at full load. Ideal for a general purpose low cost PC or for a presentation PC, such as a large size 28" picture frame to replace an A2 printer or presentation displays in meeting rooms, lobby, hotels, etc. The very low power consumption allows the use of a passive cooler, which makes this PC completely maintenance free and literally silent when paired with an SSD. Performance will feel like a decent tablet. Recommended OS Ubuntu. It also may serve as a streaming PC for Gaming or Video. Be aware that in some countries an Intel Celeron CPU is lower cost and at the same time faster.
 
+### Athlon 5350
+This is the speed upgrade for the Entry Level System. It is 3 x faster than the Sempron-2650 and almost as fast as the Pentium-G3250. This CPU will give you a very snappy Office / General Purpose PC. The power budget is still very small with 25W in total, which leads to additional savings in power supply and CPU cooler. Bear in mind that this is the fastest CPU that you can plug into the Entry Motherboard. If you plan on growing the performance of your PC, then you will be better served with the Mid Range Motherboard. But if you are looking for lowest cost, low power consumption HTPC / Office PC, this is the best value — with quite a margin.
+
 ### Pentium-G3250
 The Pentium G3250 is 400% faster than the Sempron-2650. Office Apps will feel snappy.  Power Consumption is also about 300% higher. This CPU uses the LGA 1150 socket, used by most current shipping Intel CPUs, up to the very fast i7-4790. This means you can dramatically upgrade your CPU performance at a later time.
 

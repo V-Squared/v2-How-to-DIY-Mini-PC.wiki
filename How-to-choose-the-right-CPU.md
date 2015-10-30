@@ -16,7 +16,7 @@
     About Intel CPU Sockets
     Where to find more Information
 
-
+[TOC]
 
 # Introduction
 
@@ -82,38 +82,33 @@ Short advice which CPU to choose for which purpose
 | Disk►SSD Cache      |-          |-          |-           |-           |Yes  |Yes   |
 | Disk►RAID5          |-          |-          |-           |-           |Yes  |Yes   |
 
-###  Table
-[ML] Build Comparison Tables:
 
-- Entry Level CPUs
-- Mid Range CPUs
-- High End CPUs
+## CPU Features explained
 
-For an example on how to build the table in markdown → https://github.com/V-Squared/v2-How-to-DIY-Mini-PC/wiki/How-to-choose-the-Motherboard
+| CPU Feature | Feature explained |
+|--------------------:|:------------------|
+|Model►Name|Model Name of the CPU. It is easy to find exactly this CPU in any online shop searching the Model Name|
+|Model►Brand|Brand of CPU. Make sure the Motherboard you choose is for the same brand|
+|Model►Series|Series of CPU|
+|Model►Core Name|Name of the Core. Useful if you want to search for similar CPUs in your favorite online shop|
+|Model►# of Cores|More cores of the same Model will be faster, but also use more power|
+|Perf►Clock|Maximum clock speed by factory settings|
+|Perf►L2 Cache|Extremely fast memory. More of it is better|
+|Perf►L3 Cache|Slower than L2 cache, but faster than DDR memory. More is better|
+|Perf►CPU Bench|Rating in www.cpubenchmark.net|
+|Perf►GPU Bench|Rating in http://www.videocardbenchmark.net/|
+|Perf►Quick Video|Acceleration for conversion of video for online sharing video editing|
+|Perf►Max Resolution|Max Resolution of Display connected to Motherboard|
+|Perf►Overclocking| Does the vendor allow overclocking? (Yes|No)|
+|Misc►Socket|Name of Socket. Make sure to use a Motherboard with same socket|
+|Misc►Power TDP|Maximum Thermal Design Power aka TDP. Make sure to use a CPU cooler that can handle the power|
+|Misc►Boxed Cooler|Is a cooler included when buying a CPU. When building a value PC, this cooler will be OK. If you want to build a high end or very silent PC, check out ViCase-Cooler options|
+|Mem►Max Size|Max Size of Memory|
+|Mem►Type|DDR3 or DDR4|
+|Mem►Speed|Max Clock Speed Speed of Memory in MHz|
+|Disk►Hybrid Disk|Speed up HDD by caching data on the SSD. Makes your HDD faster|
+|Disk►RAID5|Requires at least 3 Disks. Makes your HDD significantly faster and the same time makes your data more safe. Even when one disk can fails you will still have all data.|
 
-### Rows
-
-Model►Name
-Model►Brand
-Model►Series
-Model►Core Name
-Model►# of Cores
-Perf►Clock
-Perf►L2 Cache
-Perf►L3 Cache
-Perf►CPU Bench
-Perf►GPU Bench
-Perf►Quick Video
-Perf►Max Resolution
-Perf►Overclocking
-Misc►Socket
-Misc►Power TDP
-Misc►Boxed Cooler
-Mem►Max Size
-Mem►Type
-Mem►Speed
-Disk►Hybrid Disk
-Disk►RAID5
 
 ### List of CPUs (with Tag Lines)
 - [Sempron-2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367) $31US  - AMD - Entry Level
@@ -127,6 +122,7 @@ Disk►RAID5
 |CPU Name         |Benchmark|
 |----------------:|:--------|
 |Sempron-2650|900|
+|Athlon 5350|2600|
 |Pentium-G3250|3341|
 |i3-4160|5041|
 |i5-6500|7050
@@ -156,31 +152,7 @@ Choose this CPU if you are looking for the Ultimate in CPU performance.
 
 
 
-## CPU Features explained
 
-| CPU Feature | Feature explained |
-|--------------------:|:------------------|
-|Model►Name|Model Name of the CPU. It is easy to find exactly this CPU in any online shop searching the Model Name|
-|Model►Brand|Brand of CPU. Make sure the Motherboard you choose is for the same brand|
-|Model►Series|Series of CPU|
-|Model►Core Name|Name of the Core. Useful if you want to search for similar CPUs in your favorite online shop|
-|Model►# of Cores|More cores of the same Model will be faster, but also use more power|
-|Perf►Clock|Maximum clock speed by factory settings|
-|Perf►L2 Cache|Extremely fast memory. More of it is better|
-|Perf►L3 Cache|Slower than L2 cache, but faster than DDR memory. More is better|
-|Perf►CPU Bench|Rating in www.cpubenchmark.net|
-|Perf►GPU Bench|Rating in http://www.videocardbenchmark.net/|
-|Perf►Quick Video|Acceleration for conversion of video for online sharing video editing|
-|Perf►Max Resolution|Max Resolution of Display connected to Motherboard|
-|Perf►Overclocking| Does the vendor allow overclocking? (Yes|No)|
-|Misc►Socket|Name of Socket. Make sure to use a Motherboard with same socket|
-|Misc►Power TDP|Maximum Thermal Design Power aka TDP. Make sure to use a CPU cooler that can handle the power|
-|Misc►Boxed Cooler|Is a cooler included when buying a CPU. When building a value PC, this cooler will be OK. If you want to build a high end or very silent PC, check out ViCase-Cooler options|
-|Mem►Max Size|Max Size of Memory|
-|Mem►Type|DDR3 or DDR4|
-|Mem►Speed|Max Clock Speed Speed of Memory in MHz|
-|Disk►Hybrid Disk|Speed up HDD by caching data on the SSD. Makes your HDD faster|
-|Disk►RAID5|Requires at least 3 Disks. Makes your HDD significantly faster and the same time makes your data more safe. Even when one disk can fails you will still have all data.|
 
 # About Intel CPU Sockets
 ## Overview
@@ -229,6 +201,7 @@ This is a great way to start: [Power Search: Processors - Desktops](http://www.n
 - Search in Google for "Data Sheet" + CPU Model
 - Pick the link based on: http://ark.intel.com/products/
 - Example: [Data Sheet Intel® Core™ i7-6700K Processor](Intel® Core™ i7-6700K Processor )
+
 
 
 

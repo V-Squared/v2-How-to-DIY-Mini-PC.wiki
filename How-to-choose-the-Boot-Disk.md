@@ -109,7 +109,7 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 |NVME PCIe SSD 800GB| 2.1 GB/s | 800 MB/s | 420k     | 210k        |
 
 ## Choice / Links / Reasoning
-- [SATA3 2.5" SSD 120GB](http://www.newegg.com/Product/Product.aspx?Item=0D9-0021-00005) The cheapest one in NewEgg
+- [SATA3 2.5" SSD 120GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820721107&cm_re=SV300S37A%2f120G-_-20-721-107-_-Product) The cheapest one in NewEgg
 - [SATA3 2.5" SSD 250GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Common choice, good value, high speed, from SSD Leader Samsung
 - [SATA3 2.5" SSD 500GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02DV8166) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
 - [SATA3 2.5" SSD 1TB](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K2GN1593) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.

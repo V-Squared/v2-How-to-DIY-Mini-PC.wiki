@@ -143,5 +143,8 @@ For a regular PC running Windows 10 or Ubuntu and a bunch of Apps 120 GB will be
 # Reference
 - http://www.samsung.com/us/computer/ssd-evo
 - http://www.samsung.com/us/computer/ssd-pro
-
+- http://www.pcworld.com/article/2904340/intel-750-series-ssd-review-storage-so-fast-only-the-highest-end-pcs-can-keep-up.html
+- http://www.pcworld.com/article/2899351/everything-you-need-to-know-about-nvme.html
+- https://en.wikipedia.org/wiki/SATA_Express#U.2
+- https://en.wikipedia.org/wiki/NVM_Express
  

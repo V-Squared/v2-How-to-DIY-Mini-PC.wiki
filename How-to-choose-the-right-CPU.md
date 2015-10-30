@@ -76,10 +76,10 @@ Short advice which CPU to choose for which purpose
 | Misc►Socket         |AM1        |AM1        |LGA 1150   |LGA 1150   |LGA1151    |LGA1151    |
 | Misc►Power TDP      |25W        |25W        |53W        |54W        |65W        |91W        |
 | Misc►Boxed Cooler   |Included   |Included   |Included   |Included   |Included   |Not included|
-| Mem►Max Size        |-          |-         |32 GB      |32 GB      |64 GB      |64 GB      |
-| Mem►Type            |DDR3       |DDR3       |DDR3-1333, DDR3L-1333 @ 1.5V|DDR3-1333/1600, DDR3L-1333/1600 @ 1.5V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|DDR4-1866/2133, DDR3L-1333/1600 @ 1.35V|
-| Mem►Speed           |1333       |1600       |DDR3-1333, DDR3L-1333|DDR3-1333/1600, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|DDR4-1866/2133, DDR3L-1333/1600|
-| Disk►Hybrid Disk    |-          |-          |-           |-           |Yes  |Yes   |
+| Mem►Max Size        |32 GB      |32 GB      |32 GB      |32 GB      |64 GB      |64 GB      |
+| Mem►Type            |DDR3       |DDR3       |DDR3       |DDR3       |DDR4       |DDR4       |
+| Mem►Speed           |1333       |1600       |1600       |DDR3       |DDR4       |DDR4       |
+| Disk►SSD Cache      |-          |-          |-           |-           |Yes  |Yes   |
 | Disk►RAID5          |-          |-          |-           |-           |Yes  |Yes   |
 
 ###  Table

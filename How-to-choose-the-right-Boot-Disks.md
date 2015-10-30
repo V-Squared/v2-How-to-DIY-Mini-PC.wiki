@@ -98,6 +98,7 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 # Comparison Table
 | Disk       | Read Speed | Write Speed | Read IOPS  | Write IOPS  |
 |-----------:|:----------:|:-----------:|:----------:|:-----------:|
+|Average HDD        | 150 MB/s | 150 MB/s | 0.1K     | 0.1K        |
 |SATA3 SSD 120GB    | 450 MB/s | 450 MB/s | 85K      | 55K         |
 |SATA3 SSD 250GB    | 540 MB/s | 520 MB/s | 197K     | 88K         |
 |SATA3 SSD 500GB    | 540 MB/s | 520 MB/s | 98k      | 90K         |

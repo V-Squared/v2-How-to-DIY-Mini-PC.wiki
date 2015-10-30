@@ -131,14 +131,14 @@ In terms of speeding up a PC, nothing beats value for money over using an SSD. A
 ## Entry Level and Mid Range
 Choose SATA 3 SSD for Entry Level and Mid Range PC configurations. They are low cost, fast, easy top install and compatible to all OS and Motherboards. If you are upgrading from a PC with an HDD you are in for a treat. Even the entry level SSD nowadays is 10 x faster the the best Desktop HDD from yesteryear. 
 
-## High End Gaming / Workstation
-The next higher performance is NVME M.2. For twice the cost you get about 300 ... 400% speed increase over SSD. This is not a bad deal and over time the cost for fast M.2 shall drop further.
+## High End
+The next higher performance is NVME M.2. For twice the cost you get about 300 ... 400% speed increase over SSD. This is not a bad deal and over time the cost for fast M.2 shall drop further. Bear in mind that this only works well with latest high end motherboards and latest OS and requires extra care during installation. When the time comes we will provide a How-To Video on YouTube.
 
 ## High Performance Server
-Consumer M.2 modules overheat when loaded with the workload of a server and they also do not support that kind of traffic over long time. This is where the 750 Series from Intel fits in. In terms of IO Operations even faster than NVME M.2 modules and designed for the heavy load in a Server. The performance gain you get get nowadays is mind blowing. Compared to a very fast 7200 RPM desktop drives you get about 4000 x speed improvement. Ideal for a high workload company server. 
+Consumer M.2 modules overheat when loaded with the workload of a server and they also do not support that kind of workload. This is where the 750 Series from Intel fits in. In terms of IO Operations even faster than NVME M.2 modules and designed for the heavy load in a Server.
 
 ## Recommendations on capacities
-For a regular PC running Windows 10 or Unbuntu and a bunch of Apps 120 GB will be fine. If your budget is not too tight for $50 US more you get 250 GB and have some room to grow. If you store a lot of Photos / Movies / Songs you will need more space. However, for these data a slower HDD will do in most cases and gives you more space for your money. For more information → Data Disk.
+For a regular PC running Windows 10 or Ubuntu and a bunch of Apps 120 GB will be fine. If your budget is not too tight for $50 US more you get 250 GB and have some room to grow. If you store a lot of Photos / Movies / Songs you will need more space. However, for these data a slower HDD will do in most cases and gives you more space for your money. For more information → Data Disk.
 
 # Reference
 - http://www.samsung.com/us/computer/ssd-evo

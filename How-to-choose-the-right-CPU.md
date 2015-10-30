@@ -16,8 +16,6 @@
     About Intel CPU Sockets
     Where to find more Information
 
-[TOC]
-
 # Introduction
 
 ## The problem this article solves

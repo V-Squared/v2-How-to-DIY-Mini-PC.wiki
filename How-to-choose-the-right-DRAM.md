@@ -3,21 +3,34 @@
     Introduction
         The problem this article solves
         How this Article solves the problem
-        Is there an easier way    
-    How this Article works        
+        Is there an easier way
+    How this Article works
         Side by side comparison
-        Assign Memory to Use Cases       
+        Assign Memory to Use Cases
         Advice
+    Understanding Memory
+        DDR3 vs DDR4
+        Memory speed with and without overclocking
+        Dual-channel memory architecture
     Memory Comparison
         Memory Comparison Table
         Memory Features explained
         List of Memory
-        Choose thinking
+        Thoughts on picking Memory Modules
+            The Entry & Mid MoBo: DDR3 1600 MHz
+            The High End MoBo: DDR4 2133+ MHz
     Advice
-        Memory speed and CPU overclock
-        Dual-channel memory architecture
-        Advice for choosing a Memory
-        Reference
+        Avoid collision of Memory Module with CPU Cooler
+        Always use two Memory Modules
+        Memory for Entry Level
+        Memory for Mid Range
+        Memory for High End
+    Conclusion
+        DDR4 is the future
+        Always use two Memory Modules
+        Recommended Memory Size
+    Reference
+
 
 # Introduction
 
@@ -46,15 +59,52 @@ To make picking a memory's configuration easier the V²Configurator simply asks 
 ## Advice
 Short advice which Memory to choose for which purpose
 
+# Understanding Memory
+## DDR3 vs DDR4
+These are the key differences
+| Memory Type:        |DDR3       |DDR4     |
+|:--------------------|:-------:  |:-------:|
+|Clock Speed(MHz)     |1600       |2133     |
+|Operating Voltages   |1.35V ... 1.5V|1.05V ... 1.2V|
+|Power Consumption    |Higher     |Lower    |
+|Max Mem size in ITX  |16 GB      |32 GB    |
+|Pins                 |240 pins   |288 pins |
+
+Please note that DDR3 is at the end of its life cycle. This means it is very mature and offers the best value. DDR4 is just at the beginning of its life cycle and it comes at a premium.
+ 
+ 
+## Memory speed with and without overclocking
+Recent CPUs all have the same standard memory clock speeds:
+| Memory Type:        |DDR3       |DDR4     |
+|:--------------------|:-------:  |:-------:|
+|Clock Speed(MHz)     |1600       |2133     |
+
+If you want to go faster you need two things:
+
+1. Motherboard that allows overclocking
+2. Memory that is rated at a higher clock rate
+
+Please read the respective manufacturers advice on overclocking. From the moment on that you start over clocking you are responsible to keep your system reliable.
+
+## Dual-channel memory architecture
+Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For this reason two Memory Modules will give you twice the memory speed than only one module. In other words when choosing memory for your Motherboard, always use two modules of the same kind to benefit from double speed. This is called Dual-channel memory architecture.
+
 # Memory Comparison
 
 ## Memory Comparison Table
 | Memory Feature          |DDR3       |DDR4     |
 |:--------------------    |:-------:  |:-------:|
-|Perf►Speed(MHz)          |1600       |2133     |
-|Perf►Overclock Speed(MHz)|1600       |3200     |
-|Perf►Max Size            |16 GB      |32 GB    |
-|Misc►MoBo                |Entry&Mid  |High     |
+|Speed(MHz)               |1600       |2133     |
+|Overclock Speed(MHz)     |1600       |3200     |
+|Max Mem Size in ITX MoBo |16 GB      |32 GB    |
+|MoBo Class               |Entry & Mid|High     |
+|Profile (1)              |Low        |High     |
+|ViCase CPU Cooler        |Cooler-L (2)|Cooler-XL (3)|
+
+- (1) Memory Modules come with Low Profile and High Profile. Since we use DDR3 in cost sensitive Entry and Mid Range configurations and DDR4 in performance demanding High End Builds, we chose all DDR3 modules to be Low Profile and all DDR4 Modules to be High Profile
+- (2) ViCase-Cooler-L is a very cost efficient design without heat pipes. It does not allow space for High Profile Memory Modules. 
+- (3) ViCase-Cooler-XL uses 5 heat pipes. This not only makes it a very powerful CPU cooler, but the design also made space for High Profile Memory modules. 
+
 
 ## Memory Features explained
 | Memory Feature          |Feature explained|
@@ -65,39 +115,55 @@ Short advice which Memory to choose for which purpose
 |Misc►MoBo                |Match MoBo|
 
 ## List of Memory
-- DDR3 2GB-$13-1 x 2GB Kingston 1600
-- DDR3 4GB-$27-2 x 2GB Crucial 1600
-- DDR3 8GB-$38-2 x 4GB G.SKILL 1600
-- DDR3 16GB-$78-2 x 8GB G.SKILL 1600
-- DDR4 4GB-$27-1 x 4GB Crucial 2400
-- DDR4 8GB-$54-2 x 4GB G.SKILL 2400
-- DDR4 16GB-$135-2 x 8GB G.SKILL 3200
-- DDR4 32GB-$255-2 x 16GB CORSAIR 2400
+- DDR3 2GB - $13 - 1 x 2GB Kingston 1600
+- DDR3 4GB - $27 - 2 x 2GB Crucial 1600
+- DDR3 8GB - $38 - 2 x 4GB G.SKILL 1600
+- DDR3 16GB - $78 - 2 x 8GB G.SKILL 1600
+- DDR4 8GB - $53 - 2 x 4GB Crucial 2400
+- DDR4 16GB - $108 - 2 x 8GB Hyber-X 3200
+- DDR4 32GB - $255 - 2 x 16GB CORSAIR 2400
 
-## Choice thinking
-### The Entry and Mid MoBo we recommend support these memory DDR3 1600
-- [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) the cheapest one, I choose one memory stick for this, because the price of 1 GB memory is the same as 2 GB memory 
-- [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148758) without heatsink one and check
-- [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231546) the one with low profile heatsink
-- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231558) the one with low profile heatsink
+## Thoughts on picking Memory Modules
+### The Entry & Mid MoBo: DDR3 1600 MHz
+- [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) lowest cost. There was no point in choosing 1 GB Module, as it almost costs the same.
+- [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148758) Low Profile so it does not collide with Cooler-L
+- [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231546) Low Profile so it does not collide with Cooler-L
+- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231558) Low Profile so it does not collide with Cooler-L
 
-### The High end MoBo we recommend support these memory DDR4 3200+*(*OC) / 2933*/ 2800*/ 2400*/ 2133
-- [4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148862) This is the most common one in NewEgg and there is not 2 GB DDR4 memory exist in Newegg, so I choose 1 pcs 4 GB DDR4 memory 
-- [8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231886) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and we only slower 33%, can save 35% memory 
-- [16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231902) This one is Optimized for 6th Gen Intel Core Processor & Z170(the MoBo we recommended) and most common in NewEgg
-- [32 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) 3200 is out of stock in newegg, 2933 and do not exist in newegg, so we only have two choice: 2800, 2400 and 2133. I choose 2400, because if I choose 2800, I need to spend 18% more memory, only get 17% speed faster. 
+### The High End MoBo: DDR4  2133+ MHz
+- [2 x 4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148864) Most common DDR4 memory on Newegg. This is also the smallest available. 
+- [2 x 8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820104530) Fast CAS Latency, Good Heat Spreader, 5 Star Reviews, Moderate Price
+- [2 x 16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) Good heat spreader, decent CAS, moderate price
 
-## Advice
- 
-## Memory speed and CPU overclock
-In [the datasheet of the CPU](http://ark.intel.com/products/88195/Intel-Core-i7-6700K-Processor-8M-Cache-up-to-4_20-GHz), it say the memory type is DDR4-1866/2133, so for CPU normal using, we only can use DDR4-1866/2133 memory. If you want to use more faster memory, you need to overclock the CPU and you can use up to DDR4-3200 memory after CPU overclocking.
+# Advice
+## Avoid collision of Memory Module with CPU Cooler
+Memory Modules come with Low Profile and High Profile. Low Profile will work with ViCase-Cooler-L. High Profile Modules may collide with the Cooler-L, depending on your Motherboard layout. As always, if you do not want to be troubled with such details, use the Wizard of the V²Configurator. All our ready made configurations using High Profile Memory Modules use the ViCase-Cooler-XL to ensure conflict free assembly for you. Its more expensive design based on heat pipes allows for larger memory modules. To make life simple, all DDR3 memory modules we selected are Low Profile and all DDR4 Modules are High Profile. This makes for straight forward paring: DDR3 with ViCase-Cooler-L and DDR4 with ViCase-Cooler-XL.
 
-### Dual-channel memory architecture
-Dual-channel memory architecture is a technology that increases the data transfer rate between the DRAM memory and the memory controller by adding more channels of communication between them. Theoretically this multiplies the data rate by exactly the number of channels present. Dual-channel memory employs two channels.
-The dual-channel architectures work by increasing the number of data wires available in the memory bus, doubling the available bandwidth. So two memory stick will be faster than one memory stick
+## Always use two Memory Modules
+Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For this reason two Memory Modules will give you twice the memory speed than only one module. In other words when choosing memory for your Motherboard, always use two modules of the same kind to benefit from double speed. This is called Dual-channel memory architecture. All our ready made configurations use two Memory Modules, except for the lowest entry level configuration where lower cost was more important than speed.
 
-### Advice for choosing a Memory
+## Memory for Entry Level
+Choose a single Memory Module of 2 GB DDR3 for Entry Level systems if cost is paramount. For $14 more you get 4 GB and twice the memory bandwidth, which is good value for money. Choose 1600 MHz over 1333, because it is faster and when shopping carefully you can find the 1600 MHz for the same price.
 
-### Reference
+## Memory for Mid Range
+Choose 4 GB DDR3 in 2 x 2GB Modules @ 1600 MHz if you run standard applications. If you run virtual machines, go for 8 GB. More memory is always better, but there is also hitting the ceiling with very diminished returns on your investment. If in doubt, check respective forums of your app and ask around how much memory they are using.
+
+## Memory for High End
+Choose 8 GB DDR4 in 2 x 4GB Modules @ 2133 MHz when you run most demanding Apps. Also consult with the documentation of your App, they may recommend more. More memory is always better, but there is also hitting the ceiling with very diminished returns on your investment. If in doubt, check respective forums of your app and ask around how much memory they are using. If you are running demanding apps in virtual machines you may want to start with 16 GB.
+
+# Conclusion
+## DDR4 is the future
+DDR4 is the future. Immediate benefits are that a DDR4 Mini-ITX system supports 32 GB, whereas a DDR3 Mini-ITX only supports 16 GB. When running very demanding apps or running virtual machines this extra memory makes a difference. Real world memory benchmarks show no big speed difference today. This will change in the future. DDR3 is at the end and DDR4 at the beginning of its life cycle.
+## Always use two Memory Modules
+This is the most important thing to remember from this Article: Two Memory Modules are twice as fast than one!
+## Recommended Memory Size
+| Performance Level | Minimum Memory Size |
+|------------------:|:--------------------|
+|Entry Level        | 2 GB Single Module  |
+|Mid Range          | 4 GB DDR3 in 2 x 2GB Modules @ 1600 MHz|
+|Mid Range          | 8 GB DDR4 in 2 x 4GB Modules @ 2133 MHz|
+
+# Reference
+- [Puget Systems►Tech Primer: DDR4 RAM](https://www.pugetsystems.com/labs/articles/Tech-Primer-DDR4-RAM-589/)
 - [Wikipedia►Multi-channel memory architecture](https://en.wikipedia.org/wiki/Multi-channel_memory_architecture)
 - [Everything You need to know about the multi-channel memory architecture](http://www.hardwaresecrets.com/everything-you-need-to-know-about-the-dual-triple-and-quad-channel-memory-architectures/2/)

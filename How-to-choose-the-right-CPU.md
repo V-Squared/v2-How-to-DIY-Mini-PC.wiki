@@ -58,25 +58,25 @@ Short advice which CPU to choose for which purpose
 ## CPU Comparison Table
 | CPU Feature         |Entry CPU Value|Entry CPU Performance|Mid CPU Value|Mid CPU Performance|High CPU Value|High CPU Performance|
 |:--------------------|:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |:-------:  |
-| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[Pentium-G3250](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117449)|[i3-4160](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117447&cm_re=i3-4160-_-19-117-447-_-Product)|[i5-6500](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117563&cm_re=i5-6500-_-19-117-563-_-Product)|[i7-6700K](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117559&cm_re=i7-6700K-_-19-117-559-_-Product)|
+| Model►Name          |[Sempron 2650](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113367)|[Athlon 5350](http://www.newegg.com/Product/Product.aspx?Item=N82E16819113364)|[i3-4160](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117447)|[i5-4570S](http://www.newegg.com/Product/Product.aspx?Item=N82E16819116897)|[i5-6500](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117563)|[i7-6700K](http://www.newegg.com/Product/Product.aspx?Item=N82E16819117559)|
 | Model►Brand         |AMD        |AMD        |Intel      |Intel      |Intel      |Intel      |
-| Model►Series        |Sempron    |Athlon     |Pentium    |Core i3    |Core i5    |Core i7    |
+| Model►Series        |Sempron    |Athlon     |Core i3    |Core i5    |Core i5    |Core i7    |
 | Model►Core Name     |Kabini     |Kabini     |Haswell    |Haswell    |Skylake    |Skylake    |
-| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |Dual-Core  |Quad-Core  |Quad-Core  |
-| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.2 GHz    |3.6 GHz    |3.2 GHz    |4.0 GHz    |
-| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |2 x 256KB  |4 x 256KB  |4 x 256KB  |
+| Model►# of Cores    |Dual-Core  |Quad-Core  |Dual-Core  |Quad-Core  |Quad-Core  |Quad-Core  |
+| Perf►Clock          |1.4 GHz    |2.05 GHz   |3.6 GHz    |2.9 GHz    |3.2 GHz    |4.0 GHz    |
+| Perf►L2 Cache       |1MB        |2MB        |2 x 256KB  |4 x 256KB  |4 x 256KB  |4 x 256KB  |
 | Perf►L3 Cache       |None       |None       |3MB        |3MB        |6MB shared |8MB shared|
-| Perf►CPU Bench      |900        |2589       |3341       |5041       |7050       |11000      |
-| Perf►GPU Bench      |280        |361        |           |546        |1128       |1128       |
+| Perf►CPU Bench      |900        |2589       |5041       |6621     |7050       |11000      |
+| Perf►GPU Bench      |280        |361        |546        |       |1128       |1128       |
 | Perf►Quick Video    |-          |-          |Yes        |Yes        |Yes        |Yes        |
-| Perf►Max Resolution |2560 x 1600|2560 x 1600|2560 x 1600|4096 x 2304|4096 x 2304|4096 x 2304|
-| Perf►Overclocking   |Yes        |Yes        |-          |Yes        |Yes        |Yes        |
+| Perf►Max Resolution |2560 x 1600|2560 x 1600|4096 x 2304|4096 x 2304|4096 x 2304|4096 x 2304|
+| Perf►Overclocking   |Yes        |Yes        |Yes          |Yes        |Yes        |Yes        |
 | Misc►Socket         |AM1        |AM1        |LGA 1150   |LGA 1150   |LGA1151    |LGA1151    |
-| Misc►Power TDP      |25W        |25W        |53W        |54W        |65W        |91W        |
+| Misc►Power TDP      |25W        |25W        |54W        |65W        |65W        |91W        |
 | Misc►Boxed Cooler   |Included   |Included   |Included   |Included   |Included   |Not included|
 | Mem►Max Size        |32 GB      |32 GB      |32 GB      |32 GB      |64 GB      |64 GB      |
 | Mem►Type            |DDR3       |DDR3       |DDR3       |DDR3       |DDR4       |DDR4       |
-| Mem►Speed           |1333       |1600       |1600       |DDR3       |DDR4       |DDR4       |
+| Mem►Speed           |1333       |1600       |1600       |1600       |2133       |2133       |
 | Disk►SSD Cache      |-          |-          |-           |-           |Yes  |Yes   |
 | Disk►RAID5          |-          |-          |-           |-           |Yes  |Yes   |
 
@@ -134,11 +134,11 @@ Choose this CPU if you are looking for the lowest cost or for the lowest power c
 ### Athlon 5350
 This is the speed upgrade for the Entry Level System. It is 3 x faster than the Sempron-2650 and almost as fast as the Pentium-G3250. This CPU will give you a very snappy Office / General Purpose PC. The power budget is still very small with 25W in total, which leads to additional savings in power supply and CPU cooler. Bear in mind that this is the fastest CPU that you can plug into the Entry Motherboard. If you plan on growing the performance of your PC, then you will be better served with the Mid Range Motherboard. But if you are looking for lowest cost, low power consumption HTPC / Office PC, this is the best value — with quite a margin.
 
-### Pentium-G3250
-The Pentium G3250 is 400% faster than the Sempron-2650. Office Apps will feel snappy.  Power Consumption is also about 300% higher. This CPU uses the LGA 1150 socket, used by most current shipping Intel CPUs, up to the very fast i7-4790. This means you can dramatically upgrade your CPU performance at a later time.
-
 ### i3-4160
-Another 50% faster in CPU performance than the Pentium. The integrated GPU is also significantly faster and you can play games such as Minecraft. For most Video Editing purpose the integrated GPU is sufficient. E.g. we edited our Indiegogo Pitch Video on this CPU w/o GPU. This CPU uses the same LGA 1150 socket with the benefits described above.
+The i3 is about twice the speed than the Athlon 5350. Also GPU performance is another mark up. Now you can play games such as Minecraft or work with more demanding Apps. E.g. most Video Editing up to 1080p will be fine.  E.g. we edited our Indiegogo Pitch Video on this CPU w/o GPU. This CPU uses the same LGA 1150 socket. This means you can replace this CPU at a later time even with an i5 or i7 Quad Core. Enough room to grow. Pairing the i3 with the GTX-750 will be your entry ticket to the world of high end gaming.
+
+### i5-4570S
+This is another mark up. Besides faster CPU score via Quad Core also get Hyper-V, ideal if you plan to run virtual machines. This CPU is also powerful enough to drive bigger GPU cards that GTX 750, such as the GTX 970.
 
 ### i5-6500
 This is a Quad Core CPU. Choose this CPU for High End Gaming, Video Editing, Audio Editing, Photo Editing, 3D Design or other very demanding applications. Instead of going all the way to an i7 Quad Core you often higher performance for you money by investing into a PCIe Add In Card of the type corresponding to your application. The i5-6500 CPU comes with the newly released LGA 1151 socket with the key benefit to support DDR4, which at the same price is twice as fast as DDR3. Also current DDR4 motherboards support larger memory size of up to 32 GB.
@@ -199,6 +199,7 @@ This is a great way to start: [Power Search: Processors - Desktops](http://www.n
 - Search in Google for "Data Sheet" + CPU Model
 - Pick the link based on: http://ark.intel.com/products/
 - Example: [Data Sheet Intel® Core™ i7-6700K Processor](Intel® Core™ i7-6700K Processor )
+
 
 
 

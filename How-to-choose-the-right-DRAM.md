@@ -62,6 +62,7 @@ Short advice which Memory to choose for which purpose
 # Understanding Memory
 ## DDR3 vs DDR4
 These are the key differences
+
 | Memory Type:        |DDR3       |DDR4     |
 |:--------------------|:-------:  |:-------:|
 |Clock Speed(MHz)     |1600       |2133     |
@@ -75,6 +76,7 @@ Please note that DDR3 is at the end of its life cycle. This means it is very mat
  
 ## Memory speed with and without overclocking
 Recent CPUs all have the same standard memory clock speeds:
+
 | Memory Type:        |DDR3       |DDR4     |
 |:--------------------|:-------:  |:-------:|
 |Clock Speed(MHz)     |1600       |2133     |
@@ -92,6 +94,7 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 # Memory Comparison
 
 ## Memory Comparison Table
+
 | Memory Feature          |DDR3       |DDR4     |
 |:--------------------    |:-------:  |:-------:|
 |Speed(MHz)               |1600       |2133     |
@@ -107,6 +110,7 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 
 
 ## Memory Features explained
+
 | Memory Feature          |Feature explained|
 |:--------------          |:-------:        |
 |Perf►Speed(MHz)          |Max Clock Speed of Memory|
@@ -115,6 +119,7 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 |Misc►MoBo                |Match MoBo|
 
 ## List of Memory
+
 - DDR3 2GB - $13 - 1 x 2GB Kingston 1600
 - DDR3 4GB - $27 - 2 x 2GB Crucial 1600
 - DDR3 8GB - $38 - 2 x 4GB G.SKILL 1600
@@ -125,12 +130,14 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 
 ## Thoughts on picking Memory Modules
 ### The Entry & Mid MoBo: DDR3 1600 MHz
+
 - [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) lowest cost. There was no point in choosing 1 GB Module, as it almost costs the same.
 - [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148758) Low Profile so it does not collide with Cooler-L
 - [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231546) Low Profile so it does not collide with Cooler-L
 - [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231558) Low Profile so it does not collide with Cooler-L
 
 ### The High End MoBo: DDR4  2133+ MHz
+
 - [2 x 4 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148864) Most common DDR4 memory on Newegg. This is also the smallest available. 
 - [2 x 8 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820104530) Fast CAS Latency, Good Heat Spreader, 5 Star Reviews, Moderate Price
 - [2 x 16 GB DDR4](http://www.newegg.com/Product/Product.aspx?Item=N82E16820233866) Good heat spreader, decent CAS, moderate price
@@ -157,6 +164,7 @@ DDR4 is the future. Immediate benefits are that a DDR4 Mini-ITX system supports 
 ## Always use two Memory Modules
 This is the most important thing to remember from this Article: Two Memory Modules are twice as fast than one!
 ## Recommended Memory Size
+
 | Performance Level | Minimum Memory Size |
 |------------------:|:--------------------|
 |Entry Level        | 2 GB Single Module  |
@@ -164,6 +172,7 @@ This is the most important thing to remember from this Article: Two Memory Modul
 |Mid Range          | 8 GB DDR4 in 2 x 4GB Modules @ 2133 MHz|
 
 # Reference
+
 - [Puget Systems►Tech Primer: DDR4 RAM](https://www.pugetsystems.com/labs/articles/Tech-Primer-DDR4-RAM-589/)
 - [Wikipedia►Multi-channel memory architecture](https://en.wikipedia.org/wiki/Multi-channel_memory_architecture)
 - [Everything You need to know about the multi-channel memory architecture](http://www.hardwaresecrets.com/everything-you-need-to-know-about-the-dual-triple-and-quad-channel-memory-architectures/2/)

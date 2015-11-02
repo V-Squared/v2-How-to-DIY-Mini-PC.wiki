@@ -1,27 +1,5 @@
 # Table of Contents
-    Introduction
-        The Problem this Article solves
-        How this Article solves the problem
-        Is there an easier way?
-    Understanding Disk Technologies for Boot Disk
-        SSD vs HDD for Boot Disk
-        Why it is important that the Boot-Disk is fast?
-        Can’t every disk boot?
-        SATA3 vs NVME-M.2 vs NVME-PCIe
-        What about NVME 2.5” Disks?
-        What about mSATA?
-        What about SSD SATA RAID 0
-    Choice of Boot Disk
-    Comparison Table
-        Choice / Links / Reasoning
-    Advice
-        SSD vs HDD for Boot Disk
-        Why a fast Boot-Disk is so important?
-        Entry Level and Mid Range
-        High End Gaming / Workstation
-        High Performance Server
-        Recommendations on capacities
-    Reference
+[TOC]
 
 
 
@@ -77,8 +55,8 @@ Simply put, they forgot to standardize the cables to connect to a motherboard. W
 ## What about mSATA?
 We build systems with mSATA. But they have two problems: a) They run significantly more hot than the 2.5" counterparts and b) mSATA to SATA adapter are finicky. Instead we choose to offer plenty of 2.5" bays to make your life easy and simply use 2.5" SSD disks. Cheaper, easier to buy, run cooler and better brands available.
 
-## What about SSD SATA RAID 0
-You can stripe SATA SSD and double the data rate. You need an Intel Motherboard that supports RAID. Only high end motherboards have this feature. But nowadays motherboards also have M.2. which is significantly faster than SATA SSD Raid. We chose M.2 for high end.
+## What about SSD SATA RAID 
+You can stripe SATA SSD in RAID 0 to double the data rate or mirror the disks for higher availability. You need an Intel Motherboard that supports RAID. Only high end motherboards have this feature. 
 
 
 
@@ -87,6 +65,8 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 # Choice of Boot Disk
 - SATA3 2.5" SSD 120GB-$50 - Kingston - SSDNow V300 Series - SV300S37A/120G
 - SATA3 2.5" SSD 250GB-$96 - Samsung - 850 EVO- MZ-75E250B/AM
+- SATA RAID 0 SSD 500 GB $192 - 2x Samsung - 850 EVO- MZ-75E250B/AM
+- SATA RAID 1 SSD 250 GB $192 - 2x Samsung - 850 EVO- MZ-75E250B/AM
 - SATA3 2.5" SSD 500GB- $173 - Samsung - 850 EVO - MZ-7KE512BW
 - SATA3 2.5" SSD 1TB- $366 - Samsung - 850 EVO - MZ-75E1T0B/AM
 - NVME M.2 SSD 256 GB - $200 -  Samsung - 950 Pro - MZ-V5P256BW
@@ -101,6 +81,8 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 |Average HDD        | 150 MB/s | 150 MB/s | 0.1K     | 0.1K        |
 |SATA3 2.5" SSD 120GB| 450 MB/s | 450 MB/s | 85K      | 55K         |
 |SATA3 2.5" SSD 250GB| 540 MB/s | 520 MB/s | 197K     | 88K         |
+|SATA RAID 0 SSD 500 GB| 1000 MB/s| 1000 MB/s| 350k   | 140k        |
+|SATA RAID 1 SSD 250 GB| 540 MB/s | 520 MB/s | 197K   | 88K         |
 |SATA3 2.5" SSD 500GB| 540 MB/s | 520 MB/s | 98k      | 90K         |
 |SATA3 2.5" SSD 1TB |  540 MB/s | 520 MB/s | 98k      | 90K         |
 |NVME M.2 SSD 256GB | 2.2 GB/s | 900 MB/s | 270k     | 85K         |
@@ -111,6 +93,8 @@ You can stripe SATA SSD and double the data rate. You need an Intel Motherboard 
 ## Choice / Links / Reasoning
 - [SATA3 2.5" SSD 120GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820721107&cm_re=SV300S37A%2f120G-_-20-721-107-_-Product) The cheapest one in NewEgg
 - [SATA3 2.5" SSD 250GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Common choice, good value, high speed, from SSD Leader Samsung
+- [SATA RAID 0 SSD 500 GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Twice the speed. Works only in High End Motherboard.
+- [SATA RAID 1 SSD 250 GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02CZ2241) Redundant Boot Disk for high reliability. Works only in High End Motherboard.
 - [SATA3 2.5" SSD 500GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA2W02DV8166) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
 - [SATA3 2.5" SSD 1TB](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K2GN1593) Common choice, good value, high speed, from SSD Leader Samsung. The most common one in NewEgg.
 - [NVME M.2 SSD 256 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820147466) Newest, fastest M2 from SSD leader Samsung. 3 x faster than SATA 3
@@ -132,10 +116,10 @@ In terms of speeding up a PC, nothing beats value for money over using an SSD. A
 Choose SATA 3 SSD for Entry Level and Mid Range PC configurations. They are low cost, fast, easy top install and compatible to all OS and Motherboards. If you are upgrading from a PC with an HDD you are in for a treat. Even the entry level SSD nowadays is 10 x faster the the best Desktop HDD from yesteryear. 
 
 ## High End
-The next higher performance is NVME M.2. For twice the cost you get about 300 ... 400% speed increase over SSD. This is not a bad deal and over time the cost for fast M.2 shall drop further. Bear in mind that this only works well with latest high end motherboards and latest OS and requires extra care during installation. When the time comes we will provide a How-To Video on YouTube.
+You have two choices for higher performance of SATA3 SSD: 1) RAID 0 of two SATA3 SSD. This will double the speed and capacity. Alternatively choose NVME M.2. For twice the cost you get about 300 ... 400% speed increase over SSD or 150 ... 200% of speed over RAID0 SSD. Bear in mind that this only works well with latest high end motherboards and latest OS and requires extra care during installation. When the time comes we will provide a How-To Video on YouTube.
 
 ## High Performance Server
-Consumer M.2 modules overheat when loaded with the workload of a server and they also do not support that kind of workload. This is where the 750 Series from Intel fits in. In terms of IO Operations even faster than NVME M.2 modules and designed for the heavy load in a Server.
+Consumer M.2 modules overheat when loaded with the workload of a server and they also do not support that kind of workload. This is where the 750 Series from Intel fits in. In terms of IO Operations even faster than NVME M.2 modules and designed for the heavy load in a Server. In case you want to build a system with even more reliability, you can choose SSD RAID 1 for a redundant boot disk and choose the NVME-PCIe as Data Disk.
 
 ## Recommendations on capacities
 For a regular PC running Windows 10 or Ubuntu and a bunch of Apps 120 GB will be fine. If your budget is not too tight for $50 US more you get 250 GB and have some room to grow. If you store a lot of Photos / Movies / Songs you will need more space. However, for these data a slower HDD will do in most cases and gives you more space for your money. For more information → Data Disk.
@@ -148,3 +132,4 @@ For a regular PC running Windows 10 or Ubuntu and a bunch of Apps 120 GB will be
 - https://en.wikipedia.org/wiki/SATA_Express#U.2
 - https://en.wikipedia.org/wiki/NVM_Express
  
+

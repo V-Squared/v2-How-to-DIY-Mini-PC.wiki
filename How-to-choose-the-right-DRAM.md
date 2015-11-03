@@ -125,7 +125,7 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 - DDR3 8GB - $45 - 2 x 4GB Crucial 1600
 - DDR3 16GB - $80 - 2 x 8GB G.SKILL 1600
 - DDR4 8GB - $53 - 2 x 4GB Crucial 2400
-- DDR4 16GB - $108 - 2 x 8GB Hyber-X 3200
+- DDR4 16GB - $108 - 2 x 8GB Hyber-X 2666
 - DDR4 32GB - $255 - 2 x 16GB CORSAIR 2400
 
 ## Thoughts on picking Memory Modules

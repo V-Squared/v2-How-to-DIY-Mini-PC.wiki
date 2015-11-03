@@ -122,8 +122,8 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 
 - DDR3 2GB - $13 - 1 x 2GB Kingston 1600
 - DDR3 4GB - $27 - 2 x 2GB Crucial 1600
-- DDR3 8GB - $38 - 2 x 4GB Crucial 1600
-- DDR3 16GB - $78 - 2 x 8GB Crucial 1600
+- DDR3 8GB - $45 - 2 x 4GB Crucial 1600
+- DDR3 16GB - $80 - 2 x 8GB G.SKILL 1600
 - DDR4 8GB - $53 - 2 x 4GB Crucial 2400
 - DDR4 16GB - $108 - 2 x 8GB Hyber-X 3200
 - DDR4 32GB - $255 - 2 x 16GB CORSAIR 2400
@@ -134,7 +134,7 @@ Each Memory Module is 64 Bit. Today's CPUs have a 128 Bit memory connection. For
 - [2 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239850) lowest cost. There was no point in choosing 1 GB Module, as it almost costs the same.
 - [4 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148758) Low Profile so it does not collide with Cooler-L
 - [8 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148544) Low Profile so it does not collide with Cooler-L
-- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148545) Low Profile so it does not collide with Cooler-L
+- [16 GB DDR3](http://www.newegg.com/Product/Product.aspx?Item=N82E16820231606) Low Profile so it does not collide with Cooler-L
 
 ### The High End MoBo: DDR4  2133+ MHz
 

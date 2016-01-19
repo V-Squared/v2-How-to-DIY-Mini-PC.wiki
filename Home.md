@@ -8,4 +8,5 @@
 - How to choose the right Backup Solution
 - How to build a DIY All-In-One with GPU
 - How to build a DIY Mini-PC with GPU
+- [Custom Build PC Family](https://github.com/V-Squared/v2-How-to-DIY-Mini-PC/wiki/Custom-Build-PC-Family)
 

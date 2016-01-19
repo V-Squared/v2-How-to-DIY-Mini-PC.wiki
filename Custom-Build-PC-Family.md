@@ -1,3 +1,25 @@
+# PC Comparison 
+| MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
+|:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
+| Noise Level | silent (\*1) | silent (\*1)| quiet ... normal (\*2)| quiet ... normal (\*2) | quiet ... normal (\*2) |
+| CPU►Model | i3-4160 | i7-4790S | i5-4590S | i7-4790K | i7-6700K | 
+| CPU►Clock | 3.6 GHz | 4.0 GHz | 3.7 GHz | 4.4 GHz | 4.2 GHz |
+| Memory | 4GB-DDR3 | 16GB-DDR3 | 8GB-DDR3 | 16GB-DDR3 | 32GB-DDR4 |
+| GPU►Model | CPU integrated | CPU integrated | GTX 750 Ti | K1200 | K1200 |
+| GPU►Memory | Shared | Shared | 2GB-GDDR5 | 4GB-GDDR5 | 4GB-GDDR5 |
+| GPU►CUDA Cores | 0 | 0 | 640 | 512 | 512 |
+| SSD►GB | 250 GB | 250 GB | 250 GB | 250 GB | 512 GB |
+| SSD►Benchmark | 540 MB/s | 540 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
+| HDD►GB | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |
+| HDD►Benchmark | - | - | 150 MB/s | 150 MB/s | 300 MB/s |
+| Display►Total Ports | 3 | 3 | 7 | 7 | 7 |
+| Display►4K @ 60 Hz Ports | 0 | 0 | 4 | 4 | 4 |
+| Extras►Wireless | No | No | No | No | 802.11 a/c |
+| Extras►Arduino | No | No | No | Yes | Yes |
+| Extras►Case | Value | Alu | Alu | Alu | Alu |
+| Extras►Case Light | Blue | Blue | RGB | RGB | RGB |
+
+
 
 
 # Common Features

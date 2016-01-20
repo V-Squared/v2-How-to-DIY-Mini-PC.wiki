@@ -1,7 +1,8 @@
+
 # PC Comparison 
 | MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
-| Noise Level | silent (\*1) | silent (\*1)| quiet ... normal (\*2)| quiet ... normal (\*2) | quiet ... normal (\*2) |
+| Noise Level | silent (\*1) | silent (\*1)| quiet (\*2)... normal (\*3)| quiet (\*2)... normal (\*3) | quiet (\*2)... normal (\*3) |
 | CPU►Model | i3-4160 | i7-4790S | i5-4590S | i7-4790K | i7-6700K | 
 | CPU►Clock | 3.6 GHz | 4.0 GHz | 3.7 GHz | 4.4 GHz | 4.2 GHz |
 | Memory | 4GB-DDR3 | 16GB-DDR3 | 8GB-DDR3 | 16GB-DDR3 | 32GB-DDR4 |
@@ -20,7 +21,46 @@
 | Extras►Case Light | Blue | Blue | RGB | RGB | RGB |
 
 
+- **Operating System:** You choose your Pre-Installed OS:
+   1. Windows® 10 (64-Bit) is included in price
+   2. LINUX Ubuntu at $99 US discount.
+- (\*1) **Silent:** as virtually inaudible or technically 15 dBA. The PC noise is equivalent to a person shallow breathing at 1 m ( 3 feet ) distance. 
+- (\*2) **Quiet:** as in barely noticeable or technically 25 dBA. This is caused by adding the hard disks. Removing the disks from the configuration will make your PC silent again when operating under idle to medium loads.
+- (\*3) **Normal loudness:** as in noticeable background noise or technically 35 dBA. This is caused mostly by the GPU fan.
 
+# Full Customization
+Above table shows 5 Base configurations. This gives you a convenient starting point. More configuration options are available in the V²Configurator. We will modify it so that you one out of the five Base Configuration and then can customize your PC.
+
+# PC Comparison additional details
+Additional details not available on the web pages:
+
+| MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
+|:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
+| CPU►Benchmark | 5041 | 9600 | 7211 | 11218 | 11024 |
+| CPU►Cores | 2 | 4 | 4 | 4 | 4 |
+| CPU►Hyper Threading | No | Yes | No | Yes | Yes |
+| CPU►TDP | 65W | 65W | 65W | 100W | 100W |
+| GPU►Model | HD 4400 | HD4600 | GTX 750 Ti | K1200 | K1200 |
+| SSD►Interface | SATA 3 | SATA 3 | SATA 3 | SATA 3 | M.2 NVME |
+| SSD►Cache (*1) | No | No | No | No | Yes |
+| HDD►Free Bay | 1 | 1 | 0 | 0 | 0 |
+| Cooler►Fan Ø | 90 mm | 90 mm | 90 mm | 120 mm | 120 mm |
+| Cooler►Design | low noise | low noise | low noise | 5 heat pipes | 5 heat pipes |
+| Cooler►Speed | 1200 RPM | 1200 RPM | 1200 RPM | 700 ... 1600 RPM | 700 ... 1600 RPM |
+| Motherboard | [H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451) | [H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451) | [H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451) | [H81M-ITX](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157451) | [Z170-ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) |
+| Socket | 1150 | 1150 | 1150 | 1150 | 1151 |
+| Approx. Weight | 2.5 kg | 2.5 kg | 3 kg | 3 kg | 3.5 kg |
+| Wireless | No | No | No | No | 802.11 a/c |
+
+
+
+- (*1) SSD Cache is a function of Gen 6 Intel CPU
+
+
+
+
+
+   
 
 # Common Spec
 | Common Features     | Detail     |
@@ -39,3 +79,80 @@
 | Power Distribution| Two standard PC Power outlets C13 , 600W max, 110 ... 240V, 6A Fuse user replaceable. Ideal to power and protect Displays. Cables not included. |
 | Surge Protection | Integrated Surge Protection on Power Line for the PC and all devices connected through power distribution. |
 | Power Inlet | C14 standard PC inlet. Cable is not included.<br>110V ... 240V, 6A Fuse User Replaceable<br> |
+
+
+
+
+
+
+
+# Choose Base Models for efficient building
+
+## How is this relevant
+If we choose the parts of the different base models right it is possible to build a base system and test it. A base system includes: 
+
+1. Case 
+2. Power Supply
+3. Motherboard
+4. Boot Disk
+
+## One Power Supply for all Models
+- We choose high quality 80 Plus Gold 300W. It is quiet, powerful, cool and high quality
+- One power supply for all PCs makes it easy to build one base model that can be configured into any final shipping PC
+- The customer has complete freedom it expand the PC later, since any possible configurations are covered by this PSU
+
+## One Motherboard for all common models
+We choose one Motherboard for all common models. This is easy and low cost. Only for the high end model we choose one with the special features:
+
+1. M.2 Socket for NVME aka PCIe SSD (about 5x faster than SATA3)
+2. Disk RAID. If we go with Gen 6, all motherboard will have Disk RAID
+
+One Motherboard only will allow to build base models and test them. For more information, please see the → "Proposed assembly workflow" below.
+
+
+## Memory, CPU, GPU are easy to change
+After the PC is already assembled and tested you can do the final assembly even without a screw driver. Just open the top cover, change parts, close cover. Voila!
+
+## Disks are almost easy to change
+We minimize the number of time that the SSD ned to be changed. We have one common SSD in all models: 250 GB. The procedure for changing disks:
+
+1. Open 4 motherboard screws and remove the motherboard.
+2. Open 4 screws on bottom of case to loosen the Disk Screws
+3. Slide the disk out of the bay. Keep screws and rubber grommets mounted.
+
+# Proposed assembly workflow
+## Rough workflow
+1. Assembly full: (Case, SSD, PSU, default Mem, Default CPU)
+2. Connect your test system. It is a Linux System with Burn in Tests. Test and burn in all components
+3. Put the tested base system into the shelf
+4. Customer order comes in. Customize Memory, CPU, PCIe Card. Add HDD if needed. Then install final OS using the Original Installers.
+## Benefits
+- Better workload balancing. In times of few orders you can build and test base systems
+- When order comes in assembly is fast
+
+
+#Questions / Decisions to finalize Base PCs
+## 1) Should we switch to Gen 6 now?
+### Pros
+- More modern
+- Custom feels he is investing into a PC for the future
+- Long term availability of motherboards and CPUs (some Motherboards of 1150 already no longer available)
+### Cons
+- DDR4 RAM is more expensive
+## 2) Should we make boot disk mPCIe?
+- **Pros:** More bays available for HDD
+- **Cons:** Runs hotter, less reliable
+
+
+# Reference
+## Power Supply
+![](http://c1.neweggimages.com/BizIntell/item/17/104/17-104-195/1.jpg)
+- [FSP USA►Product Pages►FSP300-60FAG](http://www.fspgroupusa.com/ecommerce/retail-psu/mini-itx/fsp300-60fag.html)
+- [FSP Taiwan►Product Pages►FSP300-60FAG](http://www.fsp-group.com.tw/index.php?do=proinfo&id=1719)
+- [Amazon►FSP 300 W Power Supply 80 Plus Gold](http://www.amazon.com/FSP-Group-80Plus-Gold-Supply-FSP300-60FAG/dp/B0015PSYLQ/) $ 80 US Must click button: → 300W_Gold
+
+
+
+
+
+

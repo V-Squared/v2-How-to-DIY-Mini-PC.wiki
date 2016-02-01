@@ -1,3 +1,4 @@
+(Hubert Chen is working on new Version, to be updated soon)
 
 # PC Comparison 
 | MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |

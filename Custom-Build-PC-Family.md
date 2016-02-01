@@ -1,6 +1,95 @@
-(Hubert Chen is working on new Version, to be updated soon)
 
-# PC Comparison 
+# Overview of Changes
+- Split Table into Silent & Quiet
+- Each group gets 3 Models: Entry, Mid, High End
+- Column Heading will get a ViCase Icon plus ViCase Bar Graph
+- Completely switch to Gen 6 Processors and Motherboards
+- Add SSD Raid to some models for higher performance at same cost
+- Up the High End Silent Model to 4K @ 60 Hz and 
+- Entry: 120 GB SSD only
+- New High Motherboards: 
+   - **Entry:** [ASRock H170M-ITX/DL](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669) $90 US
+   - **High End:** [ASRock Fata1ty Z170 ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) 4K @ 60 Hz  $175 US
+
+# 6 ViCase Mini PC Models (new)
+## Entry: Silent i3 Workstation
+This computer is virtually inaudible when working, even under constant full load! The i3 packs enough punch for common work. Up to 3 Displays allow for smooth multitasking.
+- CPU 33%
+- Disk 20%
+- GPU 20%
+- Mem 20%
+
+
+## Mid: Silent i5 Workstation
+Step up features over Entry: i5 Quad Core is almost twice as powerful CPU and RAID SSD doubles the disk bandwidth. Ideal if you need more speed, e.g. for Virtualization.
+- CPU 66%
+- Disk 40%
+- GPU 20%
+- Mem 50%
+
+
+## Ultra: Silent i7 Workstation
+The M2 PCIe SSD is extremely fast and so is the i7 CPU. This is an extremely fast powerhouse that still remains inaudible. Ideal for most demanding applications.
+- CPU 100%
+- Disk 100%
+- GPU 20%
+- Mem 80%
+
+## GTX: Quiet powerful 3D Workstation
+This is a powerful 3D Workstation with 640 Cuda Cores with 2 GB GDD5 and four 4K Displays @ 60 Hz. Great balance of fast SSD and large size HDD. Combined with the i5 you get a powerful 3D Workstation that remains relatively quiet. Powerful and cost efficient 3D Workstation for: Adobe Creative Cloud, 3D Design, Video Editing, etc ...
+- CPU 66%
+- Disk 50%
+- GPU 80%
+- Mem 50%
+
+## Quadro: Quiet High End 3D Workstation
+Step up feature i7 Processor plus nVidia Quadro with 4 GB GDDR5 and more memory. Ideal for very demanding work.
+- CPU 100%
+- Disk 70%
+- GPU 100%
+- Mem 80%
+
+## Extreme: Quiet Ultimate 3D Workstation
+Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwidth you can cut through disk intensive design work. 32 GB of DDR4 memory add to the performance gain for very demanding use cases.
+- CPU 100%
+- Disk 100%
+- GPU 100%
+- Mem 100%
+
+
+# PC Comparison (new)
+| MoBo Feature    | Entry   | Mid    | Ultra  | GTX     | Quadro  | Extreme |
+|:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
+| Noise Level | silent (\*1) | silent (\*1)|silent (\*1)| quiet (\*2)| quiet (\*2)| quiet(\*2) |
+| CPU►Model | i3-6100 | i5-6500 | i7-6700 | i5-6500 | i7-6700 | i7-6700K | 
+| CPU►Clock | 3.7 GHz | 3.6 GHz | 4.0 GHz | 3.6 GHz | 4.0 GHz | 4.0 GHz |
+| Memory | 4GB-DDR4 | 8GB-DDR4 | 16GB-DDR4 | 8GB-DDR3 | 16GB-DDR4 | 32GB-DDR4 |
+| GPU►Model | HD 530 | HD 530 | HD 530 | GTX 750 Ti | K1200 | K1200 |
+| GPU►Memory | Shared | Shared | Shared | 2GB-GDDR5 | 4GB-GDDR5 | 4GB-GDDR5 |
+| GPU►CUDA Cores | 0 | 0 | 0 | 640 | 512 | 512 |
+| SSD►GB | 120 GB | 250 GB | 500 GB | 250 GB | 250 GB | 512 GB |
+| SSD►Speed | 450 MB/s | 900 MB/s | 1080 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
+| HDD►GB | - | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |
+| HDD►Benchmark | - | - | - | 150 MB/s | 150 MB/s | 300 MB/s |
+| Display►Total Ports | 2 | 2 | 3 | 7 | 7 | 7 |
+| Display►4K | 1 @ 30 Hz | 1 @ 30 Hz | 2 @ 60 Hz | 4 @ 60 Hz | 4 @ 60 Hz | 6 @ 60 Hz |
+| Extras►Wireless | No | No | 802.11 a/c | No | No | 802.11 a/c |
+| Extras►Arduino | No | No  | No | Yes | Yes | Yes | Yes |
+| Extras►Case | Value | Alu | Alu |Alu | Alu | Alu |
+| Extras►Case Light | Blue | Blue |Blue | RGB | RGB | RGB |
+
+
+- **Operating System:** You choose your Pre-Installed OS:
+   1. Windows® 10 (64-Bit) is included in price
+   2. LINUX Ubuntu at $99 US discount.
+- (\*1) **Silent:** as virtually inaudible or technically 15 dBA. The PC noise is equivalent to a person shallow breathing at 1 m ( 3 feet ) distance. 
+- (\*2) **Quiet:** as in barely noticeable or technically 25 dBA. This is caused by adding the hard disks. Under full load the GPU fan will increase to 35 dBA
+
+
+----
+
+
+# PC Comparison (with Haswell)
 | MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)| quiet (\*2)... normal (\*3)| quiet (\*2)... normal (\*3) | quiet (\*2)... normal (\*3) |
@@ -151,6 +240,7 @@ We minimize the number of time that the SSD ned to be changed. We have one commo
 - [FSP USA►Product Pages►FSP300-60FAG](http://www.fspgroupusa.com/ecommerce/retail-psu/mini-itx/fsp300-60fag.html)
 - [FSP Taiwan►Product Pages►FSP300-60FAG](http://www.fsp-group.com.tw/index.php?do=proinfo&id=1719)
 - [Amazon►FSP 300 W Power Supply 80 Plus Gold](http://www.amazon.com/FSP-Group-80Plus-Gold-Supply-FSP300-60FAG/dp/B0015PSYLQ/) $ 80 US Must click button: → 300W_Gold
+
 
 
 

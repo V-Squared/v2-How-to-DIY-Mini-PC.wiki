@@ -13,7 +13,7 @@
 
 # 6 ViCase Mini PC Models (new)
 ## Entry: Silent i3 Workstation
-This computer is virtually inaudible when working, even under constant full load! The i3 packs enough punch for common work. Up to 3 Displays allow for smooth multitasking.
+Step up features over Entry: For a little more cost this computer doubles performance in all areas except GPU.  Ideal if you need more speed, e.g. for Virtualization.
 - CPU 33%
 - Disk 20%
 - GPU 20%
@@ -21,7 +21,7 @@ This computer is virtually inaudible when working, even under constant full load
 
 
 ## Mid: Silent i5 Workstation
-Step up features over Entry: i5 Quad Core is almost twice as powerful CPU and RAID SSD doubles the disk bandwidth. Ideal if you need more speed, e.g. for Virtualization.
+The M2 PCIe SSD is extremely fast and so is the i7 CPU. This is an extremely fast powerhouse that still remains inaudible. Ideal for most demanding applications as long as you do not need extreme GPU performance or CUDA GPU computing.
 - CPU 66%
 - Disk 40%
 - GPU 20%

@@ -1,15 +1,16 @@
+# Table of Content
+- [6 ViCase Mini PC Models (new)](#6-vicase-mini-pc-models-new)
+- [PC Comparison (Skylake)](#pc-comparison-skylake)
+- [Common Specs](#common-specs)
+- [Cost Calculations](#cost-calculations)
+- [PC Comparison (with Haswell)](#pc-comparison-with-haswell)
+- [Full Customization](#full-customization)
+- [PC Comparison additional details](#pc-comparison-additional-details)
+- [Choose Base Models for efficient building](#choose-base-models-for-efficient-building)
+- [Proposed assembly workflow](#proposed-assembly-workflow)
+- [Questions / Decisions to finalize Base PCs](#questions--decisions-to-finalize-base-pcs)
+- [Reference](#reference)
 
-# Overview of Changes
-- Split Table into Silent & Quiet
-- Each group gets 3 Models: Entry, Mid, High End
-- Column Heading will get a ViCase Icon plus ViCase Bar Graph
-- Completely switch to Gen 6 Processors and Motherboards
-- Add SSD Raid to some models for higher performance at same cost
-- Up the High End Silent Model to 4K @ 60 Hz and 
-- Entry: 120 GB SSD only
-- New High Motherboards: 
-   - **Entry:** [ASRock H170M-ITX/DL](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669) $90 US
-   - **High End:** [ASRock Fata1ty Z170 ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) 4K @ 60 Hz  $175 US
 
 # 6 ViCase Mini PC Models (new)
 ## Entry: Silent i3 Workstation
@@ -17,7 +18,7 @@ This computer is virtually inaudible when working, even under constant full load
 - CPU 33%
 - Disk 20%
 - GPU 20%
-- Mem 20%
+- Mem 50%
 
 
 ## Mid: Silent i5 Workstation
@@ -57,36 +58,96 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 - Mem 100%
 
 
-# PC Comparison (new)
+# PC Comparison (Skylake)
 | MoBo Feature    | Entry   | Mid    | Ultra  | GTX     | Quadro  | Extreme |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)|silent (\*1)| quiet (\*2)| quiet (\*2)| quiet(\*2) |
 | CPU►Model | i3-6100 | i5-6500 | i7-6700 | i5-6500 | i7-6700 | i7-6700K | 
 | CPU►Clock | 3.7 GHz | 3.6 GHz | 4.0 GHz | 3.6 GHz | 4.0 GHz | 4.0 GHz |
-| Memory | 4GB-DDR4 | 8GB-DDR4 | 16GB-DDR4 | 8GB-DDR3 | 16GB-DDR4 | 32GB-DDR4 |
+| Memory | 8GB-DDR4 | 8GB-DDR4 | 16GB-DDR4 | 8GB-DDR3 | 16GB-DDR4 | 32GB-DDR4 |
 | GPU►Model | HD 530 | HD 530 | HD 530 | GTX 750 Ti | K620 | K1200 |
 | GPU►Memory | Shared | Shared | Shared | 2GB-GDDR5 | 2GB-DDR3 | 4GB-GDDR5 |
 | GPU►CUDA Cores | 0 | 0 | 0 | 640 | 384 | 512 |
-| SSD►GB | 120 GB | 250 GB | 500 GB | 250 GB | 250 GB | 512 GB |
+| SSD►GB | 120 GB | 240 GB | 500 GB | 250 GB | 250 GB | 512 GB |
 | SSD►Speed | 450 MB/s | 900 MB/s | 2500 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
 | HDD►GB | - | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |
 | HDD►Benchmark | - | - | - | 150 MB/s | 150 MB/s | 300 MB/s |
-| Display►Total Ports | 2 | 2 | 3 | 7 | 7 | 7 |
+| Display►Total Ports | 2 | 2 | 3 | 6 | 4 | 7 |
 | Display►4K | 1 @ 30 Hz | 1 @ 30 Hz | 2 @ 60 Hz | 4 @ 60 Hz | 1 @ 60 Hz | 6 @ 60 Hz |
+| Windows 10 (\*3) | Home | Home | Home | Home | Pro | Pro |
 | Extras►Wireless | No | No | 802.11 a/c | No | No | 802.11 a/c |
 | Extras►Arduino | No | No  | No | Yes | Yes | Yes | Yes |
-| Extras►Case | Value | Alu | Alu |Alu | Alu | Alu |
+| Extras►Case Material | Steel | Alu | Alu |Alu | Alu | Alu |
 | Extras►Case Light | Blue | Blue |Blue | RGB | RGB | RGB |
+| **ViCase PC Cost** | **612.00** | **766.00** | **1124.00** | **996.00** | **1,242.00** | **2,091.00** |
 
-
-- **Operating System:** You choose your Pre-Installed OS:
-   1. Windows® 10 (64-Bit) is included in price
-   2. LINUX Ubuntu at $99 US discount.
 - (\*1) **Silent:** as virtually inaudible or technically 15 dBA. The PC noise is equivalent to a person shallow breathing at 1 m ( 3 feet ) distance. 
 - (\*2) **Quiet:** as in barely noticeable or technically 25 dBA. This is caused by adding the hard disks. Under full load the GPU fan will increase to 35 dBA
+- (\*3) **Operating System:** You choose your Pre-Installed OS:
+   1. Windows® Full Edition 64-Bit is included in price, see table if it is the Home or Pro Edition 
+   2. LINUX Ubuntu at $110 US discount for Home Edition and $140 US discount on Pro Edition.
 
 
-----
+# Common Specs
+| Common Features     | Detail     |
+|:-------------------|:-------|
+| High-tech Dust Filter | Ultra low airflow resistance.<br>Ultra low noise.<br>Magnetic quick release mount.<br>Washable.  |
+| Three Chamber Cooling | This is a new and innovative cooling system resulting in greatly reduced computer noise. Two key improvements over traditional PC cooling: **1)** Each of the three heat generators (CPU, GPU, PSU) takes in cold air from outside versus hot air from inside the case. **2)** Hot air is immediately removed from case without heating up other components first.
+| ViCase-VESA Bracket Interface | Four sets of Twin-slotted holes on bottom of case to hang onto ViCase-VESA Bracket. Supports mounting connectors in four directions: Up, down, left, right.
+| ViCase-Feet Interface | Compatible with ViCase-Feet to place you PC portrait and reducing its foot print by -60%.
+| Shock Mount| Rubber Grommets to dampen shock and reduce vibration of disks Flex ATX PSU to avoid resonance noise between HDD, PSU fan and CPU fan. 
+| Noise Dampening | 1) Butyl Noise absorption foil on inside of case to absorb noise.<br>2) Large diameter low speed CPU fan
+| Security | Kensington Lock Port |
+| 12 USB Ports |6 x USB 3.0 port (SuperSpeed)<br>5 x USB 2.0 (HighSpeed)<br>1 x USB 2.0 internal for optional Arduino|
+|Skylake | Skylake is the latest Intel CPU Generation, introduced just at the end of 2015. This generation came with big changes: New DRAM socket (DDR3 → DDR4), new CPU socket: (1150 → 1151) and RAID support for all Motherboards. All ViCase Models use Skylake. So for many years to come upgrading is easy and low cost as the new sockets are here to stay.
+|Network | Ethernet Gigabit Port, WiFi Antenna mounting holes |
+|SSD Cache | SSD Caching gives you the best of both worlds: This new technologies marries the speed of SSD with the size and low cost of HDD. As you use your system it learns which files you use frequently and keeps them on the SSD cache. Your computer automatically becomes faster. |
+|Turbo Boot| All systems are configured for very fast boot  |
+| Disk RAID | All chosen motherboards support Disk RAID. In ViCase models with more than one drive we have already configured it to give you the fastest possible performance. In case you add drives later, you can add RAID too at no extra cost.|
+|Turbo Boost| All CPUs and motherboards in all ViCase Models support Turbo Boost. When your app needs more performance the CPU kicks into a higher gear to deliver you a smoother user experience.|
+| Audio | 2 x 3.5mm headphone/microphone combo port<br>1 x 3.5 mm Microphone Port<br>4 x 3.5 mm Loudspeaker Port Dolby 2.0 ... 7.1 (only in models: Ultra and Extreme) <br>Dolby® Digital Plus Home Theater Edition 7.1 Codec support (via HDMI)|
+| Size | 245 x 245 x 108 mm,<br>9.6" x 9.6" x 4.3", 6 Liters |
+| Power Supply | Industrial Level, Server Class, 300W Power Supply<br>80 Plus Gold certified,  > 90% efficiency, Double Burn-In for reliability<br>MTBF of > 100,000 hours = 50 Years @ 40 hour work weeks<br>Safety: CE,FCC,TUV,UL/cUL<br>|
+| Power Distribution| Two standard PC Power outlets C13 , 600W max, 110 ... 240V, 6A Fuse user replaceable. Ideal to power and protect Displays. Cables not included. |
+| Surge Protection | Integrated Surge Protection on Power Line for the PC and all devices connected through power distribution. Response time < 1 ps and maximum surge < 6000 A. |
+| Power Inlet | C14 standard PC inlet. Cable is not included. 110V ... 240V |
+
+
+
+
+
+# Cost Calculations
+## ViCase PC Cost Table
+Based on cost in newegg.com USA in Jan 2016
+
+|   Cost Item |  Entry  |   Mid   |  Ultra  |   GTX   |   Quadro  |  Extreme  |
+|------------:|:-------:|:-------:|:-------:|:-------:|:---------:|:---------:|
+|         CPU | 130.00 | 204.00 | 330.00 | 204.00 |  330.00  |  414.00  |
+|  Motherboard|  90.00 |  90.00 | 175.00 |  90.00 |   90.00  |  175.00  |
+|      Memory |  53.00 |  53.00 | 108.00 |  53.00 |  108.00  |  255.00  |
+|         GPU |  0.00  |  0.00  |  0.00  | 125.00 |  160.00  |  299.00  |
+|         SSD |  50.00 | 100.00 | 192.00 |  96.00 |   96.00  |  350.00  |
+|         HDD |  0.00  |  0.00  |  0.00  |  70.00 |   70.00  |  140.00  |
+|     Arduino |  0.00  |  0.00  |  0.00  |  9.00  |   9.00   |   9.00   |
+|        Case |  79.00 | 109.00 | 109.00 | 109.00 |  109.00  |  109.00  |
+| Service Fee | 100.00 | 100.00 | 100.00 | 130.00 |  130.00  |  200.00  |
+|  Windows 10 | 110.00 | 110.00 | 110.00 | 110.00 |  140.00  |  140.00  |
+| **ViCase PC Cost** | **612.00** | **766.00** | **1124.00** | **996.00** | **1,242.00** | **2,091.00** |
+
+
+## What is included in the Service Fee
+- Purchasing all PC parts
+- Shipping cost from PC parts dealer to system integrator
+- Incoming Quality control and any RMA handling costs
+- Assembly
+- Installation of OS and drivers
+- Burn in test
+- Packaging and material for shipping
+
+## What is not included in the Service Fee
+- Additional customization
+- Shipping cost and insurance from System Integrator to end user
+- Technical support for Windows (You get full version authorized to get support from Microsoft)
 
 
 # PC Comparison (with Haswell)
@@ -119,9 +180,15 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 - (\*3) **Normal loudness:** as in noticeable background noise or technically 35 dBA. This is caused mostly by the GPU fan.
 
 # Full Customization
-Above table shows 5 Base configurations. This gives you a convenient starting point. More configuration options are available in the V²Configurator. We will modify it so that you one out of the five Base Configuration and then can customize your PC.
+Above table shows 6 Base configurations. This gives you a convenient starting point. More configuration options are available in the V²Configurator. We will modify it so that you one out of the six Base Configuration and then can customize your PC.
 
 # PC Comparison additional details
+## New Skylake Motherboards: 
+   - **Entry:** [ASRock H170M-ITX/DL](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669) $90 US
+   - **High End:** [ASRock Fata1ty Z170 ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) 4K @ 60 Hz  $175 US
+
+## Haswell additional details
+This is for the Haswell Comparison, we need to update this table for Skylake!
 Additional details not available on the web pages:
 
 | MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
@@ -152,26 +219,6 @@ Additional details not available on the web pages:
 
    
 
-# Common Spec
-| Common Features     | Detail     |
-|:-------------------|:-------|
-| Hightech Dust Filter | Ultra low airflow resistance.<br>Ultra low noise.<br>Magnetic quick release mount<br>Washable.  |
-| ViCase-VESA Bracket Interface | Four sets of Twin-slotted holes on bottom of case to hang onto ViCase-VESA Bracket. Supports mounting connectors in four directions: Up, down, left, right.
-| ViCase-Feet Interface | Compatible with ViCase-Feet to place you PC portrait and reducing its foot print by -60%.
-| Shock Mount| Rubber Grommets to dampen shock and reduce vibration of disks Flex ATX PSU to avoid resonance noise between HDD, PSU fan and CPU fan. 
-| Noise Dampening | Butyl Noise absorption foil on inside of case to absorb noise.
-| Security | Kensington Lock Port |
-| 10 USB Ports |4 x USB 3.0 port (SuperSpeed)<br>5 x USB 2.0 (HighSpeed)<br>1 x USB 2.0 internal for optional Arduino|
-|Network | Ethernet Gigabit Port, WiFi Antenna mounting holes |
-| Audio | 2 x 3.5mm headphone/microphone combo port<br>1 x 3.5 mm Microphone Port<br>4 x 3.5 mm Loudspeaker Port Dolby 2.0 ... 7.1<br>Dolby® Digital Plus Home Theater Edition 7.1 Codec support (via HDMI)|
-| Size | 245 x 245 x 108 mm,<br>9.6" x 9.6" x 4.3", 6 Liters |
-| Power Supply | Industrial Level, Server Class, 300W Power Supply<br>80 Plus Gold certified,  > 90% efficiency<br>MTBF of > 100,000 hours = 50 Years @ 40 hour work weeks<br>Safety: CE,FCC,TUV,UL/cUL<br>|
-| Power Distribution| Two standard PC Power outlets C13 , 600W max, 110 ... 240V, 6A Fuse user replaceable. Ideal to power and protect Displays. Cables not included. |
-| Surge Protection | Integrated Surge Protection on Power Line for the PC and all devices connected through power distribution. |
-| Power Inlet | C14 standard PC inlet. Cable is not included.<br>110V ... 240V, 6A Fuse User Replaceable<br> |
-
-
-
 
 
 
@@ -192,13 +239,15 @@ If we choose the parts of the different base models right it is possible to buil
 - The customer has complete freedom it expand the PC later, since any possible configurations are covered by this PSU
 
 ## One Motherboard for all common models
-We choose one Motherboard for all common models. This is easy and low cost. Only for the high end model we choose one with the special features:
+We choose one Motherboard for all common models. Relatively low cost of this Motherboard combined with high run rate makes it cost efficient to always have some pre-build and tested systems available with it.  Only for the high end model we choose one with the special features:
 
 1. M.2 Socket for NVME aka PCIe SSD (about 5x faster than SATA3)
-2. Disk RAID. If we go with Gen 6, all motherboard will have Disk RAID
+2. 4k @ 60 Hz Display connector
 
 One Motherboard only will allow to build base models and test them. For more information, please see the → "Proposed assembly workflow" below.
 
+## All memory are DDR4
+This reduces inventory burden and parts management overhead.
 
 ## Memory, CPU, GPU are easy to change
 After the PC is already assembled and tested you can do the final assembly even without a screw driver. Just open the top cover, change parts, close cover. Voila!
@@ -211,35 +260,57 @@ We minimize the number of time that the SSD ned to be changed. We have one commo
 3. Slide the disk out of the bay. Keep screws and rubber grommets mounted.
 
 # Proposed assembly workflow
-## Rough workflow
-1. Assembly full: (Case, SSD, PSU, default Mem, Default CPU)
-2. Connect your test system. It is a Linux System with Burn in Tests. Test and burn in all components
-3. Put the tested base system into the shelf
-4. Customer order comes in. Customize Memory, CPU, PCIe Card. Add HDD if needed. Then install final OS using the Original Installers.
-## Benefits
-- Better workload balancing. In times of few orders you can build and test base systems
-- When order comes in assembly is fast
+## Split Assembly into Base-Assembly and Final-Build
+**Benefits:**
+
+1. Better workload balancing. In times of few orders you can build and test base systems
+2. When order comes in the assembly of the Final-Build is fast
+
+## Base-Assembly
+1. Assembly of Case + PSU + Cable Tree + Arduino in ViPanel
+2. Assembly of Motherboard. 
+	1. If you received new CPU and Memory, insert those so you can make IQC
+	2. If have no CPU and memory, use the Pentium G CPU and burn in memory
+3. Add the burn in boot disk. It is a 64 GB Linux SSD configured to automatically test all components. We have a custom burn in software that works with the PSU Monitoring in Arduino + ViPanel.
+4. Run 4 hours burn in
+
+## Final Assembly
+1. Receive customer order
+2. Take CPU, Disks, Memory and GPU from shelf or order with vendor
+3. Final Assembly
+4. Final Test and Burn in. If system was build from parts that all have been burned in already, the final burn in can be only 30 minutes. Otherwise 4 hours.
+
+## Packaging
+ViCase shipment comes from Village with additional packaging materials to package the assembled ViCase securely and on top of it to provide additional fastening of the large parts: CPU Cooler, GPU Card and PSU.
 
 
 #Questions / Decisions to finalize Base PCs
 ## 1) Should we switch to Gen 6 now?
-### Pros
-- More modern
-- Custom feels he is investing into a PC for the future
-- Long term availability of motherboards and CPUs (some Motherboards of 1150 already no longer available)
-### Cons
-- DDR4 RAM is more expensive
+- **Pros:**
+   - More modern
+   - Custom feels he is investing into a PC for the future
+   - Long term availability of motherboards and CPUs (some Motherboards of 1150 already no longer available)
+   - One memory type only, reduce inventory burden and management overhead
+- **Cons:**
+   - DDR4 RAM is more expensive
+- **Conclusion:** → DDR4
+
 ## 2) Should we make boot disk mPCIe?
 - **Pros:** More bays available for HDD
 - **Cons:** Runs hotter, less reliable
-
+- **Conclusion:** → 2.5"
 
 # Reference
+## New Skylake Motherboards: 
+   - **Entry:** [ASRock H170M-ITX/DL](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669) $90 US
+   - **High End:** [ASRock Fata1ty Z170 ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) 4K @ 60 Hz  $175 US
+   - 
 ## Power Supply
 ![](http://c1.neweggimages.com/BizIntell/item/17/104/17-104-195/1.jpg)
 - [FSP USA►Product Pages►FSP300-60FAG](http://www.fspgroupusa.com/ecommerce/retail-psu/mini-itx/fsp300-60fag.html)
 - [FSP Taiwan►Product Pages►FSP300-60FAG](http://www.fsp-group.com.tw/index.php?do=proinfo&id=1719)
 - [Amazon►FSP 300 W Power Supply 80 Plus Gold](http://www.amazon.com/FSP-Group-80Plus-Gold-Supply-FSP300-60FAG/dp/B0015PSYLQ/) $ 80 US Must click button: → 300W_Gold
+
 
 
 

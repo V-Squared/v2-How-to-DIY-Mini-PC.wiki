@@ -68,7 +68,7 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 | GPU►Memory | Shared | Shared | Shared | 2GB-GDDR5 | 4GB-GDDR5 | 4GB-GDDR5 |
 | GPU►CUDA Cores | 0 | 0 | 0 | 640 | 512 | 512 |
 | SSD►GB | 120 GB | 250 GB | 500 GB | 250 GB | 250 GB | 512 GB |
-| SSD►Speed | 450 MB/s | 900 MB/s | 1080 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
+| SSD►Speed | 450 MB/s | 900 MB/s | 2500 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
 | HDD►GB | - | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |
 | HDD►Benchmark | - | - | - | 150 MB/s | 150 MB/s | 300 MB/s |
 | Display►Total Ports | 2 | 2 | 3 | 7 | 7 | 7 |

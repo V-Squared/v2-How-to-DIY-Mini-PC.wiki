@@ -64,9 +64,9 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 | CPU►Model | i3-6100 | i5-6500 | i7-6700 | i5-6500 | i7-6700 | i7-6700K | 
 | CPU►Clock | 3.7 GHz | 3.6 GHz | 4.0 GHz | 3.6 GHz | 4.0 GHz | 4.0 GHz |
 | Memory | 4GB-DDR4 | 8GB-DDR4 | 16GB-DDR4 | 8GB-DDR3 | 16GB-DDR4 | 32GB-DDR4 |
-| GPU►Model | HD 530 | HD 530 | HD 530 | GTX 750 Ti | K1200 | K1200 |
-| GPU►Memory | Shared | Shared | Shared | 2GB-GDDR5 | 4GB-GDDR5 | 4GB-GDDR5 |
-| GPU►CUDA Cores | 0 | 0 | 0 | 640 | 512 | 512 |
+| GPU►Model | HD 530 | HD 530 | HD 530 | GTX 750 Ti | K620 | K1200 |
+| GPU►Memory | Shared | Shared | Shared | 2GB-GDDR5 | 2GB-DDR3 | 4GB-GDDR5 |
+| GPU►CUDA Cores | 0 | 0 | 0 | 640 | 384 | 512 |
 | SSD►GB | 120 GB | 250 GB | 500 GB | 250 GB | 250 GB | 512 GB |
 | SSD►Speed | 450 MB/s | 900 MB/s | 2500 MB/s | 540 MB/s | 540 MB/s | 2500 MB/s |
 | HDD►GB | - | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |

@@ -72,7 +72,7 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 | HDD►GB | - | - | - | 1 TB WD Red | 1 TB WD Red | 2 TB WD Red |
 | HDD►Benchmark | - | - | - | 150 MB/s | 150 MB/s | 300 MB/s |
 | Display►Total Ports | 2 | 2 | 3 | 7 | 7 | 7 |
-| Display►4K | 1 @ 30 Hz | 1 @ 30 Hz | 2 @ 60 Hz | 4 @ 60 Hz | 4 @ 60 Hz | 6 @ 60 Hz |
+| Display►4K | 1 @ 30 Hz | 1 @ 30 Hz | 2 @ 60 Hz | 4 @ 60 Hz | 1 @ 60 Hz | 6 @ 60 Hz |
 | Extras►Wireless | No | No | 802.11 a/c | No | No | 802.11 a/c |
 | Extras►Arduino | No | No  | No | Yes | Yes | Yes | Yes |
 | Extras►Case | Value | Alu | Alu |Alu | Alu | Alu |

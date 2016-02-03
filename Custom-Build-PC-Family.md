@@ -187,6 +187,16 @@ Above table shows 6 Base configurations. This gives you a convenient starting po
    - **Entry:** [ASRock H170M-ITX/DL](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669) $90 US
    - **High End:** [ASRock Fata1ty Z170 ITX/ac](http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650) 4K @ 60 Hz  $175 US
 
+
+## Skylake additional details
+| MoBo Feature    | Entry   | Mid    | Ultra  | GTX     | Quadro  | Extreme |
+|:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
+| MoBO | [H170M][1] | [H170M][1] | [Z170][2] | [H170M][1] | [H170M][1] | [Z170][2] | 
+
+
+[1]: http://www.newegg.com/Product/Product.aspx?Item=N82E16813157669 "Newegg►ASRock H170M-ITX/DL @ $90 US"
+[2]: http://www.newegg.com/Product/Product.aspx?Item=N82E16813157650 "Newegg►ASRock Fata1ty Z170 ITX/ac @ $175 US"
+
 ## Haswell additional details
 This is for the Haswell Comparison, we need to update this table for Skylake!
 Additional details not available on the web pages:

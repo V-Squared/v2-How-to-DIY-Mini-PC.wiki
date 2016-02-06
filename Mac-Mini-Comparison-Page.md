@@ -1,3 +1,5 @@
+Its simply impossible to get the same specs from a machine like the Mac Mini to meet the same performance as a custom built. These are the closest results based on their offerings.
+
 | MoBo Feature    | Entry   | Mid    | Ultra  |
 |:----------------|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)|silent (\*1)|

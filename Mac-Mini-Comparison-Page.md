@@ -49,9 +49,9 @@ Its simply impossible to get the same specs from a machine like the Mac Mini to 
 
 CYBERPOWER PC
 
-| MoBo Feature    | Entry   | Mid    | Ultra  |
-|:----------------|:-------:|:-------:|:-------:|
-| Noise Level | silent (\*1) | silent (\*1)|silent (\*1)| quiet (\*1)| quiet (\*1)|
+| MoBo Feature    | Entry   | Mid    | Ultra  |Mid    | Ultra  |
+|:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
+| Noise Level | silent (\*1) | silent (\*1)|silent (\*1)| quiet | quiet (\*1)|
 | CPU►Model | i3-4360 | i5-4690 | i7-4790 | i5-4690 | i7-4790K |
 | CPU►Clock | 3.7 GHz | 3.5 GHz | 3.6 GHz | 3.5 GHz | 4.0 GHz |
 | Memory | 8GB-DDR3 | 8GB-DDR3 | 16GB-DDR3 | 8GB-DDR3 | 16GB-DDR3 |

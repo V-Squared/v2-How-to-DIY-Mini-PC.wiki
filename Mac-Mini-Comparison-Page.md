@@ -2,11 +2,11 @@
 
 So I've been going around to several sites and have several observations (take them as you may)
 
--Spec for spec matching is fairly difficult when trying to match the performance of another machine to the performance of a Vicase machine. In almost all cases the price is more expensive and the specs aren't nearly as good. 
--I don't believe there are any custom PC makers doing skylake PCs (yet). So this would put us ahead of the curve.
--From dell and several others, the PCs that are within the same footprint aren't even close to comparable in performance. 
--Storage is extremely difficult to compare as most of these other venders offer single storage (no RAID) and sata III (no PCI-e)
--
+- Spec for spec matching is fairly difficult when trying to match the performance of another machine to the performance of a ViCase machine. In almost all cases the price is more expensive and the specs aren't nearly as good. 
+- I don't believe there are any custom PC makers doing Skylake PCs (yet). So this would put us ahead of the curve.
+- From dell and several others, the PCs that are within the same footprint aren't even close to comparable in performance. 
+- Storage is extremely difficult to compare as most of these other vender's offer single storage (no RAID) and SATA III (no PCI-e)
+
 
 Its simply impossible to get the same specs from a machine like the Mac Mini to meet the same performance as a custom built. These are the closest results based on their offerings.
 

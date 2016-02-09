@@ -33,29 +33,26 @@ Its simply impossible to get the same specs from a machine like the Mac Mini to 
 | **ViCase PC Cost** | **599** | **899** | **1699** |
 
 *Maxed Mini with specs is 2199
-~Dont pay attention to this second table, haven't changed anything~
+MainGear Drift Z170
 
 | MoBo Feature    | Entry   | Mid    | Ultra  |
 |:----------------|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)|silent (\*1)|
-| CPU►Model | i3-4170T | i5-4278U | i7-4578U |
-| CPU►Clock | 3.2 GHz | 2.6 GHz | 3.0 GHz |
-| Memory | 4GB-DDR3 | 8GB-DDR3 | 16GB-DDR3 |
-| GPU►Model | GTX ??? | Iris Pro| Iris Pro |
-| GPU►Memory | 2 GB| Shared | Shared |
-| GPU►CUDA Cores | 0 | 0 | 0 |
-| SSD►GB | - | 256 GB | 512 GB |
-| SSD►Speed | - | 790 MB/s | 790 MB/s |
-| HDD►GB | 500 GB | - | - |
-| HDD►Benchmark | 110 MB/s | - | - |
-| Display►Total Ports | 2 | 2 | 2 |
-| Display►4K | 1 @ 30 Hz | 1 @ 30 Hz | 1 @ 30 Hz |
-| Windows 10 (\*3) | Yosemite | Yosemite | Yosemite |
-| Extras►Wireless | 802.11 a/c | 802.11 a/c | 802.11 a/c |
-| Extras►Arduino | No | No  | No |
-| Extras►Case Material | Steel | Alu |
-| Extras►Case Light | Blue | Blue |Blue |
-| **ViCase PC Cost** | **599** | **899** | **1699** |
+| CPU►Model | i5-6500 | i7-6700 | i7-6700k |
+| CPU►Clock | 3.6 GHz | 4.0 GHz | 4.0 GHz |
+| Memory | 8GB-DDR4 | 16GB-DDR4 | 32GB-DDR4 |
+| GPU►Model | GTX 950 | GTX 950| GTX 950 |
+| GPU►Memory | 2 GB| 2GB | 2GB |
+| GPU►CUDA Cores | 768 | 768 | 768 |
+| SSD►GB | 250 GB | 250 GB | 512 GB |
+| SSD►Speed | 540 MB/s | 540 MB/s | 2500MB/s |
+| HDD►GB | 1 TB SG | 1 TB SG | 4 TB SG |
+| HDD►Benchmark | 150 MB/s | 150 MB/s | 150 MB/s |
+| Display►Total Ports | 4 | 4 | 4 |
+| Display►4K | ? @ 60 Hz | ? @ 60 Hz | ? @ 60 Hz |
+| Windows 10 (\*3) | Win 10| Win 10| Win 10|
+| Extras►Wireless | - | - | 802.11 a/c |
+| **Drift Z170 COST** | **1329** | **1564** | **2509** |
 
 CYBERPOWER PC
 Zeus SFF PC

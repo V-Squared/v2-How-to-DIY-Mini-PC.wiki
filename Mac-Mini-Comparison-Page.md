@@ -58,6 +58,7 @@ Its simply impossible to get the same specs from a machine like the Mac Mini to 
 | **ViCase PC Cost** | **599** | **899** | **1699** |
 
 CYBERPOWER PC
+Zeus SFF PC
 
 | MoBo Feature    | Entry   | Mid    | Ultra  |Mid    | Ultra  |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
@@ -81,39 +82,3 @@ CYBERPOWER PC
 | Extras►Case Light | Blue | Blue |Blue |
 | **ViCase PC Cost** | **954** | **1086** | **1368** | **1226** | **1860** |
 
-Example Build (Extreme)
-
-*BASE_PRICE: [+865]
-BLKFRISALE1: CM Storm Devastator - LED Gaming Keyboard/Mouse Combo [+0] (Black Color w/ Blue Light)
-BLUETOOTH: None
-CABLE: None
-CAS: In-Win 901 Mini ITX-Tower Gaming Case w/ 300 Watts Standard PSU, USB 3.0, Full Tempered Side Panel Window
-CD: 8X Slim DVD Super Multi-Slot Loading Rewritable Optical Drive
-CPU: Intel® Core™ i7-4790K 4.0 GHz 8MB Intel Smart Cache LGA1150 (All Venom OC Certified) [+280]
-DOCKINGSTATION: None
-FREEBIE_CU: None
-HDD: 512GB Samsung 850 PRO Series SATA-III 6.0Gb/s SSD - 550MB/s Read & 520MB/s Write [+364] (Single Drive)
-HEADSET: None
-HS_HANGER: None
-IUSB: Built-in USB 2.0 Ports
-KEYBOARD: None
-MEMORY: 16GB (8GBx2) DDR3/1866MHz Dual Channel Memory [+87] (Corsair Vengeance [+14])
-MONITOR: None
-MOPAD: None
-MOTHERBOARD: GIGABYTE GA-Z97N-WIFI Mini-ITX w/ 802.11ac WiFi + BT 4.0, Dual GbLAN, 1 PCIe x16, 4x SATA 6Gb/s (Pro OC Certified) [+61]
-MOUSE: None
-NETWORK: Onboard Gigabit LAN Network
-NFC: None
-OS: Windows 10 Home (64-bit Edition)
-PRO_WIRING: None
-RUSH: Standard Process Time: Ship within 7 to 12 Business Day
-SECURITY: None
-SERVICE: STANDARD WARRANTY: 3-YEAR [3 Year Labor, 1 Year Parts] LIMITED WARRANTY PLUS LIFE-TIME TECHNICAL SUPPORT
-SLI_BRIDGE: None
-SOUND: HIGH DEFINITION ON-BOARD 7.1 AUDIO
-SPEAKERS: None
-TUNING: None
-USBHD: ADATA DashDrive HD710 1TB 2.5" Portable Waterproof and Shock-Resistant USB3.0 External HDD [+104] (Blue Color)
-VIDEO: AMD Radeon R7 250 1GB GDDR3 PCIe 3.0 x16 Low Profile Video Card [+85] (Single Card)
-WTV: None
-_PRICE: (+1860)

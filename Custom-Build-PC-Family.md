@@ -79,7 +79,7 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 | Extras►Arduino | No | No  | No | Yes | Yes | Yes | Yes |
 | Extras►Case Material | Steel | Alu | Alu |Alu | Alu | Alu |
 | Extras►Case Light | Blue | Blue |Blue | RGB | RGB | RGB |
-| **ViCase PC Cost** | **612.00** | **766.00** | **1124.00** | **996.00** | **1,242.00** | **2,091.00** |
+| **ViCase PC Cost** | **631.00** | **785.00** | **1173.00** | **1045.00** | **1,291.00** | **2,140.00** |
 
 - (\*1) **Silent:** as virtually inaudible or technically 15 dBA. The PC noise is equivalent to a person shallow breathing at 1 m ( 3 feet ) distance. 
 - (\*2) **Quiet:** as in barely noticeable or technically 25 dBA. This is caused by adding the hard disks. Under full load the GPU fan will increase to 35 dBA
@@ -123,6 +123,7 @@ Based on cost in newegg.com USA in Jan 2016
 |   Cost Item |  Entry  |   Mid   |  Ultra  |   GTX   |   Quadro  |  Extreme  |
 |------------:|:-------:|:-------:|:-------:|:-------:|:---------:|:---------:|
 |         CPU | 130.00 | 204.00 | 330.00 | 204.00 |  330.00  |  414.00  |
+|  CPU-Cooler |  19.00 |  19.00 |  49.00 |  49.00 |   49.00  |   49.00  |
 |  Motherboard|  90.00 |  90.00 | 175.00 |  90.00 |   90.00  |  175.00  |
 |      Memory |  53.00 |  53.00 | 108.00 |  53.00 |  108.00  |  255.00  |
 |         GPU |  0.00  |  0.00  |  0.00  | 125.00 |  160.00  |  299.00  |
@@ -132,7 +133,7 @@ Based on cost in newegg.com USA in Jan 2016
 |        Case |  79.00 | 109.00 | 109.00 | 109.00 |  109.00  |  109.00  |
 | Service Fee | 100.00 | 100.00 | 100.00 | 130.00 |  130.00  |  200.00  |
 |  Windows 10 | 110.00 | 110.00 | 110.00 | 110.00 |  140.00  |  140.00  |
-| **ViCase PC Cost** | **612.00** | **766.00** | **1124.00** | **996.00** | **1,242.00** | **2,091.00** |
+| **ViCase PC Cost** | **631.00** | **785.00** | **1173.00** | **1045.00** | **1,291.00** | **2,140.00** |
 
 
 ## What is included in the Service Fee

@@ -33,7 +33,7 @@ Its simply impossible to get the same specs from a machine like the Mac Mini to 
 | **ViCase PC Cost** | **599** | **899** | **1699** |
 
 *Maxed Mini with specs is 2199
-
+~Dont pay attention to this second table, haven't changed anything~
 
 | MoBo Feature    | Entry   | Mid    | Ultra  |
 |:----------------|:-------:|:-------:|:-------:|

@@ -4,7 +4,7 @@
 |CPU Clock|3.6|3.6|
 |Memory|8GB DDR4|8GB DDR4|
 |GPU Model|GTX 750ti|GTX 950|
-|GPU Memory|2GB GDDR5||
+|GPU Memory|2GB GDDR5|2GB GDDR5|
 |GPU CUDA Cores|||
 |SSD GB|250|250|
 |SSD Speed|540MB/s|540MB/s|

@@ -1,4 +1,6 @@
-|**Computer**|Vicase|Echo Pro|
+**VICASE GTX VS. ECHO PRO**
+
+|**Computer**|Vicase GTX|Echo Pro|
 |:-----------|:-------:|:-------:|
 |CPU Model|i5-6500|i5-6500|
 |CPU Clock|3.6|3.6|
@@ -15,3 +17,44 @@
 |Win. 10 Version|Home|Home|
 |Extras Wireless|None|Wifi+Bluetooth|
 |Total Cost|**1045.00**|**1606.57**|
+
+
+**VICASE QUADRO VS. ECHO PRO**
+
+|**Computer**|Vicase Quadro|Echo Pro|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6700|i5-6700|
+|CPU Clock|4.0|4.0|
+|Memory|16GB DDR4|16GB DDR4|
+|GPU Model|K620|K620|
+|GPU Memory|2GB DDR3|2GB DDR3|
+|GPU CUDA Cores|384|384|
+|SSD GB|250|250|
+|SSD Speed|540MB/s|540MB/s|
+|HDD GB|1 TB WD Red|1TB USB 3.1|
+|HDD Speed|150MB/s|150MB/s|
+|Display Ports|4|4|
+|Display 4K|1@60|1@60|
+|Win. 10 Version|Pro|Pro|
+|Extras Wireless|None|Wifi+Bluetooth|
+|Total Cost|**1291.00**|**1966.01**|
+
+**VICASE EXTREME VS. ECHO PRO**
+
+|**Computer**|Vicase Quadro|Echo Pro|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6700k|i5-6700k|
+|CPU Clock|4.0|4.0|
+|Memory|32GB DDR4|16GB DDR4|
+|GPU Model|K1200|K1200|
+|GPU Memory|4GB GDDR5|4GB GDDR5|
+|GPU CUDA Cores|512|512|
+|SSD GB|512|512|
+|SSD Speed|2500MB/s|2500MB/s|
+|HDD GB|2 TB WD Red|2TB|
+|HDD Speed|300MB/s|300MB/s|
+|Display Ports|7|7|
+|Display 4K|6@60|6@60|
+|Win. 10 Version|Pro|Pro|
+|Extras Wireless|802.11 a/c|Wifi+Bluetooth|
+|Total Cost|**2140.00**|**2678.88**|

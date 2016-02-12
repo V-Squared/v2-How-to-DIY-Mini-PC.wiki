@@ -79,3 +79,23 @@
 |Win. 10 Version|Pro|Home|
 |Extras Wireless|None|Wifi+Bluetooth|
 |Total Cost|**1841.00**|**1850.00**|
+
+**VICASE MID VS. LENOVO M900 TINY**
+
+|**Computer**|Vicase Quadro|Echo Pro|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6500|i5-6600T|
+|CPU Clock|3.6|2.7|
+|Memory|8GB DDR4|8GB DDR4|
+|GPU Model|-|-|
+|GPU Memory|-|-|
+|GPU CUDA Cores|-|-|
+|SSD GB|240|256GB+128GB|
+|SSD Speed|900MB/s|500MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|2|2|
+|Display 4K|1@30|1@30|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|None|Wifi+Bluetooth|
+|Total Cost|**1291.00**|**1966.01**|

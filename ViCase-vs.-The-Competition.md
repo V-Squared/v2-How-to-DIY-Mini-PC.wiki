@@ -140,6 +140,8 @@
 |Extras Wireless|802.11a/c|802.11a/c|
 |Total Cost|**2140.00**|**2334.00**|
 
+**VICASE QUADRO VS. HP Z1 G2**
+
 |**Computer**|Vicase Quadro|HP Z1 G2|
 |:-----------|:-------:|:-------:|
 |CPU Model|i7-6700|i7-4790|
@@ -159,4 +161,5 @@
 |Extras Wireless|None|802.11a/c|
 |Total Cost|**1590.00**|**4331.00**|
 
+The k2100m and k620 are actually very close in terms of performance (k620 performs better)
 monitor: Acer K272HULbmiidp

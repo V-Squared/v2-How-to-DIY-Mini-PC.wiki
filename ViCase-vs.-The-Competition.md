@@ -1,4 +1,5 @@
 **VICASE GTX VS. ECHO PRO**
+Small cases, the ViCase is still smaller and monitor-mountable.
 
 |**Computer**|Vicase GTX|Echo Pro|
 |:-----------|:-------:|:-------:|
@@ -60,6 +61,7 @@
 |Total Cost|**2140.00**|**2678.88**|
 
 **VICASE QUADRO VS. LENOVO IDEACENTRE AIO 700**
+Battle of 4K IPS screens, didn't want to do extreme because the ideacentre didn't configure that high. Not the greatest price/performance table but wanted to show you. 
 
 |**Computer**|Vicase Quadro|Ideacentre AIO 700|
 |:-----------|:-------:|:-------:|
@@ -81,6 +83,7 @@
 |Total Cost|**1841.00**|**1850.00**|
 
 **VICASE MID VS. LENOVO M900 TINY**
+Another SFF case, uses mobile parts. Not quite as configurable as the ViCase.
 
 |**Computer**|Vicase Mid|M900 Tiny|
 |:-----------|:-------:|:-------:|
@@ -101,6 +104,7 @@
 |Total Cost|**785.00**|**979.00**|
 
 **VICASE GTX VS. ORIGIN OMEGA**
+SFF case but still too large to fit behind monitor. Almost spec for spec though so good price comparison.
 
 |**Computer**|Vicase GTX|Origin OMEGA|
 |:-----------|:-------:|:-------:|
@@ -141,6 +145,7 @@
 |Total Cost|**2140.00**|**2334.00**|
 
 **VICASE QUADRO VS. HP Z1 G2**
+The mother of them all, and I think a great thing to make note of. This is as far as I can tell the only Quadro all in one, and you can make a ViCase AIO with newer specs for a third of the price. The extreme would kick its ass for half the price :)
 
 |**Computer**|Vicase Quadro|HP Z1 G2|
 |:-----------|:-------:|:-------:|

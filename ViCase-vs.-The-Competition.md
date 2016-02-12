@@ -59,6 +59,8 @@
 |Extras Wireless|802.11 a/c|Wifi+Bluetooth|
 |Total Cost|**2140.00**|**2678.88**|
 
+**VICASE QUADRO VS. LENOVO IDEACENTRE AIO 700**
+
 |**Computer**|Vicase Quadro|Ideacentre AIO 700|
 |:-----------|:-------:|:-------:|
 |CPU Model|i7-6700|i5-6700|

@@ -62,11 +62,11 @@
 |**Computer**|Vicase Quadro|Ideacentre AIO 700|
 |:-----------|:-------:|:-------:|
 |CPU Model|i7-6700|i5-6700|
-|CPU Clock|4.0|3.6|
+|CPU Clock|4.0|4.0|
 |Memory|16GB DDR4|16GB DDR4|
-|GPU Model|K620|K620|
-|GPU Memory|2GB DDR3|2GB DDR3|
-|GPU CUDA Cores|384|384|
+|GPU Model|K620|GTX 950|
+|GPU Memory|2GB DDR3|2GB GDDR5|
+|GPU CUDA Cores|384||
 |SSD GB|250|200|
 |SSD Speed|540MB/s|540MB/s|
 |HDD GB|1 TB WD Red|1TB|

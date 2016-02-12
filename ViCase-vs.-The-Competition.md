@@ -99,3 +99,43 @@
 |Win. 10 Version|Home|Home|
 |Extras Wireless|None|Wifi+Bluetooth|
 |Total Cost|**785.00**|**979.00**|
+
+**VICASE GTX VS. ORIGIN OMEGA**
+
+|**Computer**|Vicase GTX|Origin OMEGA|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6500|i5-6500|
+|CPU Clock|3.6|3.6|
+|Memory|8GB DDR4|8GB DDR4|
+|GPU Model|GTX 750ti|GTX 950|
+|GPU Memory|2GB GDDR5|2GB GDDR5|
+|GPU CUDA Cores|640||
+|SSD GB|250|250|
+|SSD Speed|540MB/s|540MB/s|
+|HDD GB|1 TB WD Red|1TB|
+|HDD Speed|150MB/s|150MB/s|
+|Display Ports|4|4|
+|Display 4K|1@60|1@60|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|None|None|
+|Total Cost|**1045.00**|**1363.00**|
+
+**VICASE EXTREME VS. ORIGIN OMEGA**
+
+|**Computer**|Vicase Extreme|Origin OMEGA|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700k|i7-6700k|
+|CPU Clock|4.0|4.0|
+|Memory|32GB DDR4|32GB DDR4|
+|GPU Model|k1200|GTX 950|
+|GPU Memory|4GB GDDR5|2GB GDDR5|
+|GPU CUDA Cores|512||
+|SSD GB|512|512|
+|SSD Speed|2500MB/s|2500MB/s|
+|HDD GB|2 TB WD Red|2 TB|
+|HDD Speed|300MB/s|300MB/s|
+|Display Ports|7|4|
+|Display 4K|4@60|1@60|
+|Win. 10 Version|Pro|Pro|
+|Extras Wireless|802.11a/c|802.11a/c|
+|Total Cost|**2140.00**|**2334.00**|

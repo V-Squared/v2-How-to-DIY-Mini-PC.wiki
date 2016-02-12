@@ -41,7 +41,7 @@
 
 **VICASE EXTREME VS. ECHO PRO**
 
-|**Computer**|Vicase Quadro|Echo Pro|
+|**Computer**|Vicase Extreme|Echo Pro|
 |:-----------|:-------:|:-------:|
 |CPU Model|i7-6700k|i7-6700k|
 |CPU Clock|4.0|4.0|
@@ -82,7 +82,7 @@
 
 **VICASE MID VS. LENOVO M900 TINY**
 
-|**Computer**|Vicase Quadro|M900 Tiny|
+|**Computer**|Vicase Mid|M900 Tiny|
 |:-----------|:-------:|:-------:|
 |CPU Model|i5-6500|i5-6600T|
 |CPU Clock|3.6|2.7|

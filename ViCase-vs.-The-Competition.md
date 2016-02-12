@@ -1,4 +1,5 @@
 |**Computer**|Vicase|Echo Pro|
+|:-----------|:-------:|:-------:|
 |CPU Model|i5-6500|i5-6500|
 |CPU Clock|3.6|3.6|
 |Memory|8GB DDR4|8GB DDR4|

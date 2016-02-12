@@ -23,7 +23,7 @@
 
 |**Computer**|Vicase Quadro|Echo Pro|
 |:-----------|:-------:|:-------:|
-|CPU Model|i5-6700|i5-6700|
+|CPU Model|i7-6700|i7-6700|
 |CPU Clock|4.0|4.0|
 |Memory|16GB DDR4|16GB DDR4|
 |GPU Model|K620|K620|
@@ -43,7 +43,7 @@
 
 |**Computer**|Vicase Quadro|Echo Pro|
 |:-----------|:-------:|:-------:|
-|CPU Model|i5-6700k|i5-6700k|
+|CPU Model|i7-6700k|i7-6700k|
 |CPU Clock|4.0|4.0|
 |Memory|32GB DDR4|16GB DDR4|
 |GPU Model|K1200|K1200|
@@ -58,3 +58,22 @@
 |Win. 10 Version|Pro|Pro|
 |Extras Wireless|802.11 a/c|Wifi+Bluetooth|
 |Total Cost|**2140.00**|**2678.88**|
+
+|**Computer**|Vicase Quadro|Ideacentre AIO 700|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700|i5-6700|
+|CPU Clock|4.0|3.6|
+|Memory|16GB DDR4|16GB DDR4|
+|GPU Model|K620|K620|
+|GPU Memory|2GB DDR3|2GB DDR3|
+|GPU CUDA Cores|384|384|
+|SSD GB|250|200|
+|SSD Speed|540MB/s|540MB/s|
+|HDD GB|1 TB WD Red|1TB|
+|HDD Speed|150MB/s|150MB/s|
+|Display Ports|4|4|
+|Display 4K|1@60|1@60|
+|Display Type|Acer 27" 4k IPS |27" 4k Touch|
+|Win. 10 Version|Pro|Home|
+|Extras Wireless|None|Wifi+Bluetooth|
+|Total Cost|**1841.00**|**1850.00**|

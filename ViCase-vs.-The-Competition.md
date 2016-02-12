@@ -139,3 +139,24 @@
 |Win. 10 Version|Pro|Pro|
 |Extras Wireless|802.11a/c|802.11a/c|
 |Total Cost|**2140.00**|**2334.00**|
+
+|**Computer**|Vicase Quadro|HP Z1 G2|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700|i7-4790|
+|CPU Clock|4.0|4.0|
+|Memory|16GB DDR4|16GB DDR3|
+|GPU Model|K620|K2100m|
+|GPU Memory|2GB GDDR5|2GB GDDR5|
+|GPU CUDA Cores|384||
+|SSD GB|250|256|
+|SSD Speed|540MB/s|540MB/s|
+|HDD GB|1 TB WD Red|1TB|
+|HDD Speed|150MB/s|150MB/s|
+|Display|Acer 27" 1440p IPS|27" 1440p IPS|
+|Display Ports|4|4|
+|Display 4K|1@60|1@60|
+|Win. 10 Version|Pro|Pro|
+|Extras Wireless|None|802.11a/c|
+|Total Cost|**1590.00**|**4331.00**|
+
+monitor: Acer K272HULbmiidp

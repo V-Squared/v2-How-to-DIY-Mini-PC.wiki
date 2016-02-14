@@ -230,6 +230,8 @@ monitor: Acer T272HUL bmidpcz
 
 **VICASE ENTRY VS. HP EliteDesk 800 G2
 
+GREAT comparisons for the non-GPU models. Uses mobile processor and costs way more for almost spec for spec. This model is a bit smaller than the ViCase, but ViCase still does the job of the elitedesk: small enough to stick on the back of a monitor.
+
 |**Computer**|Vicase Entry|HP 800 G2|
 |:-----------|:-------:|:-------:|
 |CPU Model|i3-6100|i3-6300T|

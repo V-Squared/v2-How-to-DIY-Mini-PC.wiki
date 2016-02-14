@@ -90,8 +90,8 @@ Another SFF case, uses mobile parts. Not quite as configurable as the ViCase.
 |CPU Model|i5-6500|i5-6600T|
 |CPU Clock|3.6|2.7|
 |Memory|8GB DDR4|8GB DDR4|
-|GPU Model|-|-|
-|GPU Memory|-|-|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
 |GPU CUDA Cores|-|-|
 |SSD GB|240|256GB+128GB|
 |SSD Speed|900MB/s|500MB/s|
@@ -100,8 +100,8 @@ Another SFF case, uses mobile parts. Not quite as configurable as the ViCase.
 |Display Ports|2|2|
 |Display 4K|1@30|1@30|
 |Win. 10 Version|Home|Home|
-|Extras Wireless|None|Wifi+Bluetooth|
-|Total Cost|**785.00**|**979.00**|
+|Extras Wireless|None|None|
+|Total Cost|**785.00**|**836.10**|
 
 **VICASE GTX VS. ORIGIN OMEGA**
 SFF case but still too large to fit behind monitor. Almost spec for spec though so good price comparison.
@@ -189,3 +189,41 @@ monitor: Acer K272HULbmiidp
 |Win. 10 Version|Pro|Home|
 |Extras Wireless|None|Wifi+Bluetooth|
 |Total Cost|**2156.00**|**2649.00**|
+
+**VICASE MID VS. ECHO**
+
+|**Computer**|Vicase Mid|Echo|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6500|i5-6500|
+|CPU Clock|3.6|3.6|
+|Memory|8GB DDR4|8GB DDR3|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
+|GPU CUDA Cores|-|-|
+|SSD GB|240|250|
+|SSD Speed|900MB/s|900MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|2|2|
+|Display 4K|1@30|1@30|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|None|Wifi+Bluetooth|
+|Total Cost|**785.00**|**1147.27**|
+
+|**Computer**|Vicase Ultra|Echo|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700|i7-6700|
+|CPU Clock|4.0|4.0|
+|Memory|16GB DDR4|16GB DDR3|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
+|GPU CUDA Cores|-|-|
+|SSD GB|500|512|
+|SSD Speed|2500MB/s|2500MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|3|3|
+|Display 4K|2@60|2@60|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|802.11a/c|Wifi+Bluetooth|
+|Total Cost|**1173.00**|**1709.02**|

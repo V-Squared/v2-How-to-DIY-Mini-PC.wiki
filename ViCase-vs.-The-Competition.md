@@ -227,3 +227,59 @@ monitor: Acer T272HUL bmidpcz
 |Win. 10 Version|Home|Home|
 |Extras Wireless|802.11a/c|Wifi+Bluetooth|
 |Total Cost|**1173.00**|**1709.02**|
+
+**VICASE ENTRY VS. HP EliteDesk 800 G2
+
+|**Computer**|Vicase Entry|HP 800 G2|
+|:-----------|:-------:|:-------:|
+|CPU Model|i3-6100|i3-6300T|
+|CPU Clock|3.7|3.3|
+|Memory|8GB DDR4|8GB DDR4|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
+|GPU CUDA Cores|-|-|
+|SSD GB|120|128|
+|SSD Speed|450MB/s|450MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|2|2|
+|Display 4K|1@30|1@30|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|None|None|
+|Total Cost|**631.00**|**1164.01**|
+
+|**Computer**|Vicase Entry|HP 800 G2|
+|:-----------|:-------:|:-------:|
+|CPU Model|i5-6500|i5-6600T|
+|CPU Clock|3.6|2.7|
+|Memory|8GB DDR4|8GB DDR4|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
+|GPU CUDA Cores|-|-|
+|SSD GB|240|256|
+|SSD Speed|900MB/s|900MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|2|2|
+|Display 4K|1@30|1@30|
+|Win. 10 Version|Home|Home|
+|Extras Wireless|None|None|
+|Total Cost|**785.00**|**1879.01**|
+
+|**Computer**|Vicase Entry|HP 800 G2|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700|i7-6700T|
+|CPU Clock|4.0|2.8|
+|Memory|16GB DDR4|16GB DDR4|
+|GPU Model|HD 530|HD 530|
+|GPU Memory|Shared|Shared|
+|GPU CUDA Cores|-|-|
+|SSD GB|500|512|
+|SSD Speed|2500MB/s|900MB/s|
+|HDD GB|-|-|
+|HDD Speed|-|-|
+|Display Ports|3|3|
+|Display 4K|2@60|2@60|
+|Win. 10 Version|Home|Pro|
+|Extras Wireless|None|None|
+|Total Cost|**1173.00**|**2717.01**|

@@ -145,7 +145,7 @@ SFF case but still too large to fit behind monitor. Almost spec for spec though 
 |Total Cost|**2140.00**|**2334.00**|
 
 **VICASE QUADRO VS. HP Z1 G2**
-The mother of them all, and I think a great thing to make note of. This is as far as I can tell the only Quadro all in one, and you can make a ViCase AIO with newer specs for a third of the price. The extreme would kick its ass for half the price :)
+The mother of them all, and I think a great thing to make note of. This is as far as I can tell the only Quadro all in one, and you can make a ViCase AIO with newer specs for half the price. 
 
 |**Computer**|Vicase Quadro|HP Z1 G2|
 |:-----------|:-------:|:-------:|
@@ -154,20 +154,20 @@ The mother of them all, and I think a great thing to make note of. This is as fa
 |Memory|16GB DDR4|16GB DDR3|
 |GPU Model|K620|K2100m|
 |GPU Memory|2GB GDDR5|2GB GDDR5|
-|GPU CUDA Cores|384||
+|GPU CUDA Cores|384|576|
 |SSD GB|250|256|
 |SSD Speed|540MB/s|540MB/s|
 |HDD GB|1 TB WD Red|1TB|
 |HDD Speed|150MB/s|150MB/s|
-|Display|Acer 27" 1440p IPS|27" 1440p IPS|
+|Display|Acer 27" 1440p IPS Touch|27" 1440p IPS Touch|
 |Display Ports|4|4|
 |Display 4K|1@60|1@60|
 |Win. 10 Version|Pro|Pro|
 |Extras Wireless|None|802.11a/c|
-|Total Cost|**1590.00**|**4331.00**|
+|Total Cost|**2156.00**|**4331.00**|
 
 The k2100m and k620 are actually very close in terms of performance (k620 performs better)
-monitor: Acer K272HULbmiidp
+monitor: Acer T272HUL bmidpcz
 
 **VICASE QUADRO VS. DELL XPS 27 TOUCH**
 

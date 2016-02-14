@@ -5,10 +5,10 @@ Small cases, the ViCase is still smaller and monitor-mountable.
 |:-----------|:-------:|:-------:|
 |CPU Model|i5-6500|i5-6500|
 |CPU Clock|3.6|3.6|
-|Memory|8GB DDR4|8GB DDR4|
+|Memory|8GB DDR4|8GB DDR3|
 |GPU Model|GTX 750ti|GTX 950|
 |GPU Memory|2GB GDDR5|2GB GDDR5|
-|GPU CUDA Cores|||
+|GPU CUDA Cores|640|768|
 |SSD GB|250|250|
 |SSD Speed|540MB/s|540MB/s|
 |HDD GB|1 TB WD Red|1TB USB 3.1|
@@ -70,7 +70,7 @@ Battle of 4K IPS screens, didn't want to do extreme because the ideacentre didn'
 |Memory|16GB DDR4|16GB DDR4|
 |GPU Model|K620|GTX 950|
 |GPU Memory|2GB DDR3|2GB GDDR5|
-|GPU CUDA Cores|384||
+|GPU CUDA Cores|384|768|
 |SSD GB|250|200|
 |SSD Speed|540MB/s|540MB/s|
 |HDD GB|1 TB WD Red|1TB|
@@ -113,7 +113,7 @@ SFF case but still too large to fit behind monitor. Almost spec for spec though 
 |Memory|8GB DDR4|8GB DDR4|
 |GPU Model|GTX 750ti|GTX 950|
 |GPU Memory|2GB GDDR5|2GB GDDR5|
-|GPU CUDA Cores|640||
+|GPU CUDA Cores|640|768|
 |SSD GB|250|250|
 |SSD Speed|540MB/s|540MB/s|
 |HDD GB|1 TB WD Red|1TB|
@@ -133,7 +133,7 @@ SFF case but still too large to fit behind monitor. Almost spec for spec though 
 |Memory|32GB DDR4|32GB DDR4|
 |GPU Model|k1200|GTX 950|
 |GPU Memory|4GB GDDR5|2GB GDDR5|
-|GPU CUDA Cores|512||
+|GPU CUDA Cores|512|768|
 |SSD GB|512|512|
 |SSD Speed|2500MB/s|2500MB/s|
 |HDD GB|2 TB WD Red|2 TB|

@@ -168,3 +168,24 @@ The mother of them all, and I think a great thing to make note of. This is as fa
 
 The k2100m and k620 are actually very close in terms of performance (k620 performs better)
 monitor: Acer K272HULbmiidp
+
+**VICASE QUADRO VS. DELL XPS 27 TOUCH**
+
+|**Computer**|Vicase Quadro|DELL XPS 27|
+|:-----------|:-------:|:-------:|
+|CPU Model|i7-6700|i7-4790s|
+|CPU Clock|4.0|4.0|
+|Memory|16GB DDR4|16GB DDR3|
+|GPU Model|K620|GTX 750m|
+|GPU Memory|2GB DDR3|2GB GDDR5|
+|GPU CUDA Cores|384|384|
+|SSD GB|250|64|
+|SSD Speed|540MB/s|540MB/s|
+|HDD GB|1 TB WD Red|2 TB|
+|HDD Speed|150MB/s|150MB/s|
+|Display Ports|4|1|
+|Display 4K|1@60|-|
+|Display|Acer 27" 1440p Touch|27" 1440p IPS Touch|
+|Win. 10 Version|Pro|Home|
+|Extras Wireless|None|Wifi+Bluetooth|
+|Total Cost|**2156.00**|**2649.00**|

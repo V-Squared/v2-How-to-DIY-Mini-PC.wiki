@@ -11,3 +11,6 @@ As Engineer / Designer I need a PC with powerful GPU performance that goes beyon
 
 # Accessory
 Custom made PC bag with extra protection and optimized layout
+
+# Reference
+- [Task Lists to this Article](https://github.com/V-Squared/v2-How-to-DIY-Mini-PC/issues/3)

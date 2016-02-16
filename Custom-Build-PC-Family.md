@@ -1,9 +1,13 @@
 # Table of Content
-- [6 ViCase Mini PC Models (new)](#6-vicase-mini-pc-models-new)
-- [PC Comparison (Skylake)](#pc-comparison-skylake)
+
+- [PC Comparison (v4)](#pc-comparison-v4)
+- [8 ViPC Models (v4)](#8-vipc-models-v4)
+- [Cost Calculations (v4)](#cost-calculations-v4)
+- [6 ViCase Mini PC Models (v3)](#6-vicase-mini-pc-models-v3)
+- [PC Comparison (v3)](#pc-comparison-v3)
 - [Common Specs](#common-specs)
-- [Cost Calculations](#cost-calculations)
-- [PC Comparison (with Haswell)](#pc-comparison-with-haswell)
+- [Cost Calculations (v3)](#cost-calculations-v3)
+- [PC Comparison (v2)](#pc-comparison-v2)
 - [Full Customization](#full-customization)
 - [PC Comparison additional details](#pc-comparison-additional-details)
 - [Choose Base Models for efficient building](#choose-base-models-for-efficient-building)
@@ -12,7 +16,131 @@
 - [Reference](#reference)
 
 
-# 6 ViCase Mini PC Models (new)
+
+
+
+
+
+# PC Comparison (v4)
+
+## Improvements v4 → v3
+- Switched to 4 Groups: ( Work | Gaming | Design | Lightning )
+- Naming of Groups is very intuitive. It makes picking the right PC for the reader very easy.
+- Changed product name from ViCase to ViPC. Now have two different names for two different products
+- Re-Introduced AM1 with a great placement. Deliver great entry level value and expands usability of ViPC
+- Added number of cores in table to promote all Game PCs have 4 cores
+
+## Table
+| Features                  |[ViPC-1][3]|[ViPC-3][4]|[ViPC-750][5]|[ViPC-970][6]|[ViPC-620][7]|[ViPC-1200][8]|[ViPC-6400][9]|[ViPC-6700][10]|
+|---------------------------|:---------:|:---------:|:-----------:|:-----------:|:-----------:|:------------:|:---------:|:----------:|
+| Group                     |    Work   |    Work   |     Game    |    Game     |   Design    |   Design     | Lightning |  Lightning |
+| Noise Level (*1)          |   quiet   |   silent  |    normal   |   normal    |   quiet     |    quiet     |   silent  |    quiet   |
+| Grade (*2)                |  consumer |industrial |   consumer  |industrial   |industrial   | industrial   | industrial| industrial |
+| CPU►Model                 |   A-5350  |  i3-6100  |    A-5350   |  i5-6400    |  i5-6400    |   i7-6700    |  i5-6400  |   i7-6700  |
+| CPU►Clock                 |    2.05   |  3.7 GHz  |     2.05    |  3.6 GHz    |  3.6 GHz    |   4.0 GHz    |  3.6 GHz  |   4.0 GHz  |
+| CPU►Cores                 |     4     |     2     |      4      |     4       |     4       |      4       |     4     |      4     |
+| CPU►Cooler                |   boxed   |  Cooler-L |    boxed    | Cooler-XL   | Cooler-XL   |  Cooler-XL   | Cooler-XL |  Cooler-XL |
+| Memory                    |  4GB-DDR3 |  8GB-DDR4 |   8GB-DDR3  |  8GB-DDR4   | 16GB-DDR4   |  32GB-DDR4   |  8GB-DDR4 |  16GB-DDR4 |
+| GPU►Model                 | Radeon R3 |   HD 530  |  GTX 750 Ti |  GTX 970    |    K620     |    K1200     |   HD 530  |   HD 530   |
+| GPU►Memory                |   Shared  |   Shared  |  2GB-GDDR5  | 4GB-GDDR5   |  2GB-DDR3   |  4GB-GDDR5   |   Shared  |   Shared   |
+| GPU►CUDA Cores            |     0     |     0     |     640     |    1664     |    384      |     512      |     0     |      0     |
+| SSD►GB                    |   120 GB  |   480 GB  |      -      |   240 GB    |   240 GB    |   512 GB     |   480 GB  |   500 GB   |
+| SSD►Speed                 |  450 MB/s |  520 MB/s |      -      |  520 MB/s   |  520 MB/s   |  2500 MB/s   | 1040 MB/s |  2500 MB/s |
+| HDD►Size                  |500 GB Blue|     -     | 500 GB Blue |  1 TB Red   |  1 TB Red   |  2 TB Red    |     -     |      -     |
+| HDD►Benchmark             |   150     |     -     |     150     |    150      |  150 MB/s   |  300 MB/s    |     -     |      -     |
+| Display►Total Ports       |     2     |     2     |      6      |     6       |     4       |      6       |     2     |      3     |
+| Display►4K                | 1 @ 30 Hz | 1 @ 30 Hz |  2 @ 60 Hz  | 2 @ 60 Hz   | 1 @ 60 Hz   |  6 @ 60 Hz   | 1 @ 30 Hz |  2 @ 60 Hz |
+| Ubuntu  / Windows 10 (*3) |   Ubuntu  |    Home   |     Home    |    Home     |    Pro      |     Pro      |    Home   |    Home    |
+| Extras►Wireless           |     No    |     No    |      No     |     No      |     No      | 802.11 a/c   |     No    | 802.11 a/c |
+| Extras►Arduino            |     No    |     No    |     Yes     |    Yes      |    Yes      |     Yes      |     No    |     No     |
+| ViCase Model              |   Value   |   Mini    |    Value    |   Small     |    Mini     |    Mini      |    Alu    |     Alu    |
+| PSU                       | 200W      | 300W Gold | 200W        | 400W Gold   | 300W Gold   |  300W Gold   | 300W Gold | 300W Gold  |
+| Extras►Case Light         |     No    |    Blue   |     RGB     |    RGB      |    RGB      |     RGB      |     No    |     No     |
+| ViPC Cost                 | **395**   | **827**   |  **617**    | **1359**    | **1194**    |  **2086**    |  **980**  |  **1466**  |
+
+
+- (\*1) **How quiet is your ViCase:**
+   - **Silent:** as virtually inaudible, like a person shallow breathing at 1 m ( 3 feet ) distance. 
+   - **Quiet:** as in barely noticeable, like a person normal breathing at 1 m ( 3 feet ) distance. 
+   - **Normal:** Regular PC noise. More quiet than a standard Desktop case with same components.
+- (\*2) **Grade:**
+   - **Consumer:** Designed to be used for several hours per day
+   - **Industrial:** PSU, CPU Cooler, HDD are selected of parts where the manufacturer gives expected failure after 24/7 for 10 years
+- (\*3) **:** You choose your Pre-Installed OS:
+   1. **Home:** Windows® Home, Full Edition with support, 64-Bit is included in price. Discount $110 US for Ubuntu.
+   2. **Pro:** Windows® Pro, Full Edition with support, 64-Bit is included in price. Discount $140 US for Ubuntu.
+   2. **Ubuntu** Linux Ubuntu
+
+[3]: #vipc-1 "Very quiet and environmentally friendly budget PC"
+[4]: #vipc-3 "High quality and super silent work horse. Made from industrial grade components."
+[5]: #vipc-750 "Very affordable Mid Level PC gaming, delivering a marked step up from consoles"
+[6]: #vipc-970 "High End Game PC with enough performance for 3 Display surround gaming, 4K gaming and playing those ultra demanding games in high settings"
+[7]: #vipc-620 "Powerful, stylish yet affordable Design Workstation build from industrial grade components made for heavy duty work"
+[8]: #vipc-1200 "Ultra High End Design Workstation build from industrial grade components made for heavy duty work."
+[9]: #vipc-6400 "Extreme CPU and SSD performance that fits into a silent Mini PC. Ideal for Data Base Server, Photo & Video Editing and Development work needing Virtualization."
+[10]: #vipc-6700 "Insane CPU and SSD performance that fits into a silent Mini PC. Ideal for Data Base Server, Photo & Video Editing and Development work needing Virtualization. 4K Display support @ 60 Hz"
+
+
+
+# 8 ViPC Models (v4)
+## ViPC-1
+Very quiet and environmentally friendly budget PC. The 120 GB SSD makes responsive and fast to boot. The Athlon 5350 CPU with integrated graphics is snappy for modern internet browsing, web apps and office applications. In the spirit of a Budget PC it comes with Ubuntu. If however you are more comfortable with Windows you can upgrade to Windows 10 Home full edition for $110 US. Up to 2 Displays allow for smooth multitasking.
+
+## ViPC-3
+High quality and super silent work horse. Made from industrial grade components it is designed for heavy duty work. The latest i3 Gen 6 Skylake is very fast, especially in combination with a 250 GB SSD and 8 GB DDR4 RAM. The i3 packs enough punch for common work including consumer Video Editing. Up to 2 Displays allow for smooth multitasking.
+
+## ViPC-750
+Very affordable Mid Level PC gaming, delivering a marked step up from consoles in terms of image quality, frame rates and features. Cost wise it might be even lower cost versus a console if you consider that for MMO you do not need a yearly subscription and that you can buy your games now on Steam, which has frequent insanely discounted deals. The Athlon 5350 CPU is a quad core CPU, meaning that all high end games will play. Most games will play 30 ... 60 fps in High to Ultra High settings on 720p. 1080p will also play smooth with lowered quality settings. ViCase fist into a briefcase and is comfortable to bring to your friends.
+
+## ViPC-970
+High End Game PC with enough performance for 3 Display surround gaming, 4K gaming and playing those ultra demanding games in high settings. What sets ViPC-970 apart from other Game PC is the three chamber airflow design which will reduce the noise of your PC letting you enjoy your game play. ViCase fist into a briefcase and is comfortable to bring to your friends.
+
+## ViPC-620
+Powerful, stylish yet affordable Design Workstation build from industrial grade components made for heavy duty work, including long working hours and overnight batch jobs computing. It is also quieter than other PCs with same parts. ViPC-620 is build with ViCase, which is so small that place or hand it behind your Display so it works just like an All-In-One PC. Or you can easily carry it in your briefcase to work or demo in different locations.
+
+## ViPC-1200
+Ultra High End Design Workstation build from industrial grade components made for heavy duty work. Step up features of ViPC-620: i7 Quad Core, 32 GB DDR4 and K1200 which is twice as fast and support four 4K Displays @ 60 Hz. Also the disk system packs a punch with the M2. PCIe SSD that is about 500% faster than a regular SSD combined with 2TB WD Red in Disk RAID. ViPC-1200 is build with ViCase, which is so small that place or hand it behind your Display so it works just like an All-In-One PC. Or you can easily carry it in your briefcase to work or demo in different locations.
+
+## ViPC6400
+Extreme CPU and SSD performance that fits into a silent Mini PC. Ideal for Data Base Server, Photo & Video Editing and Development work needing Virtualization. Thanks to ViCase you can convert any display into an All-In-One PC. The small size make it convenient to bring your ViPC where you need. 
+
+## ViPC6700
+Insane CPU and SSD performance that fits into a silent Mini PC. Ideal for Data Base Server, Photo & Video Editing and Development work needing Virtualization. Thanks to ViCase you can convert any display into an All-In-One PC. The small size make it convenient to bring your ViPC where you need.
+
+# Cost Calculations (v4)
+
+|   Cost Item | ViPC-1 | ViPC-3 | ViPC-750 | ViPC-970 | ViPC-620 | ViPC-1200 | ViPC-6400 | ViPC-6700 |
+|------------:|:------:|:------:|:--------:|:--------:|:--------:|:---------:|:---------:|:---------:|
+|         CPU |   44   |   130  |    44    |    204   |    204   |    330    |    204    |    330    |
+|  CPU-Cooler |    0   |   19   |     0    |    49    |    49    |     49    |     49    |     49    |
+| Motherboard |   35   |   90   |    35    |    90    |    90    |    175    |     90    |    175    |
+|      Memory |   27   |   53   |    45    |    53    |    108   |    255    |     53    |    108    |
+|         GPU |    0   |    0   |    125   |    335   |    160   |    299    |     0     |     0     |
+|         SSD |   40   |   136  |     0    |    80    |    80    |    350    |    160    |    350    |
+|         HDD |   40   |    0   |    40    |    70    |    70    |    140    |     0     |     0     |
+|     Arduino |    0   |    0   |     9    |     9    |     9    |     9     |     0     |     0     |
+|        Case |   79   |   109  |    79    |    169   |    109   |    109    |    109    |    109    |
+| Service Fee |   100  |   100  |    100   |    100   |    125   |    150    |    125    |    125    |
+|          OS |    0   |   110  |    110   |    110   |    110   |    140    |    110    |    140    |
+|         PSU |   30   |   80   |    30    |    90    |    80    |     80    |     80    |     80    |
+|   ViPC Cost | **395**| **827**|  **617** | **1359** | **1194** |  **2086** |  **980**  |  **1466** |
+
+
+## New Components
+These are components that are new in v4 and not documented in the usual places:
+
+- [ASUS GeForce GTX 970 GTX970-DCMOC-4GD5](http://www.newegg.com/Product/Product.aspx?Item=N82E16814121912) $335
+- [Kingston SSSD 120 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820721107) $40
+- [Kingston SSSD 240 GB](http://www.newegg.com/Product/Product.aspx?Item=9SIA24G15S6618) $80
+- [Kingston SSSD 480 GB](http://www.newegg.com/Product/Product.aspx?Item=N82E16820239757) $136
+- [AMD Athlon 5350 Kabini Quad-Core 2.05 GHz](http://www.newegg.com/Product/Product.aspx?Item=9SIA1N83U90886) $44
+   - http://www.pcper.com/reviews/General-Tech/AMD-AM1-Platform-and-Athlon-5350-GTX-750-Ti-1080p-under-450
+   - http://www.cpubenchmark.net/cpu.php?cpu=AMD+Athlon+5350+APU+with+Radeon+R3
+
+
+
+
+# 6 ViCase Mini PC Models (v3)
 ## Entry: Silent i3 Workstation
 This computer is virtually inaudible when working, even under constant full load! The i3 packs enough punch for common work. Up to 2 Displays allow for smooth multitasking.
 - CPU 33%
@@ -58,7 +186,14 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 - Mem 100%
 
 
-# PC Comparison (Skylake)
+# PC Comparison (v3)
+
+## Improvements v3 → v2
+- Skylake only, which is Intel's 6th (and latest) Generation
+- Grouping into 3 Groups, each group with low and high end version
+- Added Noise Level
+- Added Cost Calculations
+
 | MoBo Feature    | Entry   | Mid    | Ultra  | GTX     | Quadro  | Extreme |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)|silent (\*1)| quiet (\*2)| quiet (\*2)| quiet(\*2) |
@@ -116,7 +251,7 @@ Step up feature larger and much faster M2. PCIe SSD. With its 500% faster bandwi
 
 
 
-# Cost Calculations
+# Cost Calculations (v3)
 ## ViCase PC Cost Table
 Based on cost in newegg.com USA in Jan 2016
 
@@ -151,7 +286,17 @@ Based on cost in newegg.com USA in Jan 2016
 - Technical support for Windows (You get full version authorized to get support from Microsoft)
 
 
-# PC Comparison (with Haswell)
+# PC Comparison (v2)
+## About v1
+- The configurations we used in the V² Configurator at the time of our Indiegogo Campaign
+- Made of AM1 and Haswell
+
+## What is v2 about
+- It is the first Configuration we made
+- Haswell only, which is Intel's 5th Generation
+- Still use ViCase as Product Name
+
+## Table
 | MoBo Feature    | Entry   | Turbo  | GTX     | Quadro  | Extreme |
 |:----------------|:-------:|:-------:|:-------:|:-------:|:-------:|
 | Noise Level | silent (\*1) | silent (\*1)| quiet (\*2)... normal (\*3)| quiet (\*2)... normal (\*3) | quiet (\*2)... normal (\*3) |
@@ -321,6 +466,7 @@ ViCase shipment comes from Village with additional packaging materials to packag
 - [FSP USA►Product Pages►FSP300-60FAG](http://www.fspgroupusa.com/ecommerce/retail-psu/mini-itx/fsp300-60fag.html)
 - [FSP Taiwan►Product Pages►FSP300-60FAG](http://www.fsp-group.com.tw/index.php?do=proinfo&id=1719)
 - [Amazon►FSP 300 W Power Supply 80 Plus Gold](http://www.amazon.com/FSP-Group-80Plus-Gold-Supply-FSP300-60FAG/dp/B0015PSYLQ/) $ 80 US Must click button: → 300W_Gold
+
 
 
 

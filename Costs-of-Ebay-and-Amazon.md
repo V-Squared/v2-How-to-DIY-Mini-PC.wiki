@@ -1,8 +1,7 @@
 Ebay 
 
-| MoBo Feature  | Entry   | Turbo   | GTX     | Quadro  | Extreme |Computer  |
+| Computer ID  | ViPC-1| ViPC-3| ViPC-750| ViPC-970| ViPC-620|ViPC-1200|
 |:--------------|:-------:|:-------:|:-------:|:-------:|:-------:|:--------:|
-|Computer Types|Ebay Refferal Fee (4%)|Amazon Refferal Fee (6%)|Price Difference|Cost Amazon|Computer Cost|
 |ViPC-1|15.8|23.7|7.9|418.70|395|
 |ViPC-3|33.08|49.62|16.54|876.62|827|
 |ViPC-750|24.68|37.02|12.34|654.02|617|

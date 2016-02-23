@@ -20,7 +20,7 @@ ViPC are Custom Build PCs for specific Use Cases
 
 - [Custom Build PC Family](../Custom-Build-PC-Family)
 - [ViCase Generations](../ViCase-Generations)
-- [Competition: ViPC Workstation](Competition:-ViPC-Workstation)
+- [Competition: ViPC Workstation](../wiki/Competition:-ViPC-Workstation)
 - [Mac Mini Comparison Page](../Mac-Mini-Comparison-Page)
 
 ## Articles in the Pipeline

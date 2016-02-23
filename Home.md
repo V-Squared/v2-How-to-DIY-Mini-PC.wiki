@@ -22,6 +22,7 @@ ViPC are Custom Build PCs for specific Use Cases
 - [ViCase Generations](ViCase-Generations)
 - [Competition: ViPC Workstation](../wiki/Competition:-ViPC-Workstation)
 - [Mac Mini Comparison Page](Mac-Mini-Comparison-Page)
+- [ViCase PC vs. Competition](../wiki/ViCase-PC-vs.-Competition)
 
 ## Articles in the Pipeline
 - How to choose the right Backup Solution

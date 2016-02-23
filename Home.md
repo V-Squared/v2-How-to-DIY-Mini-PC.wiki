@@ -5,7 +5,7 @@ This Article series provides deeper knowledge to assist in making choices which 
 
 # List of Know How Articles
 ## How to choose the ...
-- [Motherboard](../../wiki/How-to-choose-the-Motherboard)
+- [Motherboard](How-to-choose-the-Motherboard)
 - [CPU](../../wiki/How-to-choose-the-right-CPU)
 - [DRAM](../../wiki/How-to-choose-the-right-DRAM)
 - [Boot Disk](../../wiki/How-to-choose-the-Boot-Disk)

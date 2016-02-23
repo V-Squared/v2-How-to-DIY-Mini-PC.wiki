@@ -41,7 +41,7 @@ ViPC's electronics and firmware are developed in the V² Community and are Open 
       * Lots of DIY PC manuals and white papers
 4. Once buyer is convinced that ViPC: **1)** Has all features he is looking for **2) Has great community support → buyer goes back to Amazon Shop to buy ViPC. Buying on Amazon is no risk, as we use the Amazon feature that we guarantee money back if not satisfied. (Is this Amazon Prime?)
 5. Shop receives money through Amazon Payment. Shop uses money to buy all parts on Amazon. Amazon delivers all PC parts to Shop. Shop assembles ViPC, installs OS and initial Apps. Shops performs detailed testing and burn in. Once all tests passed, shops packages very carefully and sends to buyer.
-5. Buyer receives shipment. ViPC works out of the box. He is happy, Gives another 5 star rating -> More customers can find us
+5. Buyer receives shipment. ViPC works out of the box. He is happy, Gives another 5 star rating → More customers can find us
 
 
 # All costs selling ViPC on Amazon Shop

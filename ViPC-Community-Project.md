@@ -1,7 +1,7 @@
 # About ViPC Community Project
 
 ## What is ViPC
-ViPC are a set of open source projects to to create and publish Know How to help you to either build yourself or to buy a modular, upgradeable Mini or All-In-One Computer, made from Desktop parts.
+ViPC are a set of open source projects to create and publish Know How to help you to either build yourself or to buy a modular, upgradeable Mini or All-In-One Computer, made from Desktop parts.
 
 ## Mission of ViPC
 - Reduce the learning curve to build your own Desktop PC

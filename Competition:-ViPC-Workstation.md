@@ -17,11 +17,40 @@
 |                    Portable |          Yes         |      Yes      |    No   |   No  |          No          |
 |            Surge Protection |          Yes         |       No      |    No   |   No  |          No          |
 |          Clean Desk Cabling |          Yes         |       No      |    No   |   No  |          No          |
-|            Intel Generation |           6          |       5       |    5    |   5   |          6           |
+|            Intel Generation |           6          |       5       |    5    |   5   |           6          |
 |          Open Configuration |          Yes         |       No      |    No   |   No  |          No          |
+|                  DIY Option |          Yes         |       No      |    No   |   No  |          No          |
+|              I Fixit Option |          Yes         |       No      |    No   |   No  |          No          |
+|   Flat Fee Assembly Service |          Yes         |       No      |    No   |   No  |          No          |
+|     Flat Fee Repair Service |          Yes         |       No      |    No   |   No  |          No          |
 
 
 In general Pro Workstations are about twice as expensive from the major brands, with the notable exception of Dell, who is only 30% more expensive. All Workstations are louder, with the notable exception of again, the Mac Pro, who is actually even more quoet than ViPC. No workstation featured Surge Protection or Clean Desk Cabling. As for style, the Mac Pro is the clear winner, followed HP Z1 and ViPC while the rest are regular Desktop tower. In terms of portability ViPC is the clear winner, due to its flat size and integrated cable management, followed by Mac Pro. All others are not portable at all. ViPC stands out again for safety as being the only PC with integrated Surge Protection.
+
+## Open Configuration
+You can negotiate with the V²PC Community Store to also install PC parts of your choosing for you, such as special PCI Express Card that you need and which is not included in the V²Configurator. Basically, what you can buy we can assemble into your PC for you, as long as the parts are compatible.
+
+## DIY Option
+For the Budget conscientious. Shaves off another $100 US.
+
+## I Fixit Option
+Whereas other manufacturers will void your warranty when you try to fix it yourself, we are empowering you to do:
+
+1. We will publish our repair instructions on I-Fixit
+2. In case you need additional assistance, we have the Flat Fee Repair Service
+3. We believe that with proper maintenance and upgrading you should get more than 10 years service life from your workstation.
+
+## Flat Fee Assembly Service
+Our V² Community Stores offer a Flat Fee Assembly Service. Now you can have the best of both worlds:
+
+1. Fine control over what parts go into your PC
+2. Very cost efficient solution versus a custom build workstation
+3. Very time saving versus you build the PC yourself
+
+## Flat Fee Repair Service
+
+If you bought your ViPC in one of our V² Community Stores or with Village Tronic, then you have the option to use the Flat Fee Repair Service in case you can not fix it by yourself. The fee includes labor, parts are extra. Most computer parts in your PC will come with a 3 year warranty.
+ 
 
 # Comparison
 
